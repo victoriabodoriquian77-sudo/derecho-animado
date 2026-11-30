@@ -1,0 +1,1141 @@
+{
+ "c01-concepto": {
+  "titulo": "Qué es un contrato",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "definicion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Pensá en la última vez que compraste algo. Aunque no lo creas, ahí hubo un contrato."
+   },
+   {
+    "id": "e2",
+    "texto": "El artículo novecientos cincuenta y siete lo define con precisión."
+   },
+   {
+    "id": "e3",
+    "texto": "Contrato es el acto jurídico por el cual dos o más partes manifiestan su consentimiento."
+   },
+   {
+    "id": "e4",
+    "texto": "Ese consentimiento sirve para crear, regular, modificar, transferir o extinguir relaciones patrimoniales."
+   },
+   {
+    "id": "e5",
+    "texto": "Y una vez celebrado, el contrato es obligatorio para las partes."
+   },
+   {
+    "id": "e6",
+    "texto": "Solo puede modificarse o extinguirse por acuerdo de partes, o cuando la ley lo prevé."
+   }
+  ]
+ },
+ "c02-libertad": {
+  "titulo": "Libertad de contratar",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "limites",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "En los contratos de negociación individual existe libertad de contratación."
+   },
+   {
+    "id": "e2",
+    "texto": "Las partes son libres de celebrar el contrato y de determinar su contenido."
+   },
+   {
+    "id": "e3",
+    "texto": "Pero esa libertad tiene límites: la ley, el orden público, la moral y las buenas costumbres."
+   },
+   {
+    "id": "e4",
+    "texto": "Los jueces no pueden modificar lo que las partes pactaron."
+   },
+   {
+    "id": "e5",
+    "texto": "Salvo que una de ellas lo pida, o que la ley lo autorice expresamente."
+   }
+  ]
+ },
+ "c03-clasificacion": {
+  "titulo": "Cómo se clasifican",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "clasificacion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Los contratos se clasifican según quién queda obligado y según la ventaja que procuran."
+   },
+   {
+    "id": "e2",
+    "texto": "Son unilaterales cuando solo una de las partes se obliga hacia la otra."
+   },
+   {
+    "id": "e3",
+    "texto": "Son bilaterales cuando las partes se obligan recíprocamente."
+   },
+   {
+    "id": "e4",
+    "texto": "Y a su vez pueden ser onerosos o gratuitos."
+   },
+   {
+    "id": "e5",
+    "texto": "Onerosos cuando la ventaja de una parte es la prestación que hace la otra."
+   },
+   {
+    "id": "e6",
+    "texto": "Gratuitos cuando aseguran una ventaja independiente de toda prestación."
+   }
+  ]
+ },
+ "c04-consentimiento": {
+  "titulo": "Cómo se forma el consentimiento",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "flujo",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Los contratos se concluyen de dos maneras."
+   },
+   {
+    "id": "e2",
+    "texto": "Por la recepción de la aceptación de una oferta."
+   },
+   {
+    "id": "e3",
+    "texto": "O por una conducta de las partes que demuestre que hay acuerdo."
+   },
+   {
+    "id": "e4",
+    "texto": "¿Qué es la oferta? Una manifestación dirigida a persona determinada, con intención de obligarse."
+   },
+   {
+    "id": "e5",
+    "texto": "La oferta obliga al proponente desde que se realiza."
+   },
+   {
+    "id": "e6",
+    "texto": "Y la aceptación perfecciona el contrato."
+   }
+  ]
+ },
+ "c05-adhesion": {
+  "titulo": "Contratos por adhesión",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "adhesion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Hay otra modalidad muy distinta: el contrato por adhesión."
+   },
+   {
+    "id": "e2",
+    "texto": "Está en el artículo novecientos ochenta y cuatro del Código."
+   },
+   {
+    "id": "e3",
+    "texto": "Es aquel donde una parte adhiere a cláusulas generales predispuestas por la otra."
+   },
+   {
+    "id": "e4",
+    "texto": "No hay negociación: las cláusulas ya están escritas antes de que llegues."
+   },
+   {
+    "id": "e5",
+    "texto": "Son los términos que aceptás cuando instalás una aplicación, o cuando sacás un pasaje."
+   },
+   {
+    "id": "e6",
+    "texto": "Si hay dudas, se interpreta en contra de quien las redactó."
+   }
+  ]
+ },
+ "c06-objeto": {
+  "titulo": "El objeto del contrato",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "requisitos",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Todo contrato necesita un objeto."
+   },
+   {
+    "id": "e2",
+    "texto": "Debe ser lícito, posible y determinado o determinable."
+   },
+   {
+    "id": "e3",
+    "texto": "También debe ser susceptible de valoración económica."
+   },
+   {
+    "id": "e4",
+    "texto": "Y corresponder a un interés de las partes, aunque no sea patrimonial."
+   },
+   {
+    "id": "e5",
+    "texto": "No pueden ser objeto los hechos imposibles o prohibidos por la ley."
+   },
+   {
+    "id": "e6",
+    "texto": "Ni los contrarios a la moral, al orden público o a la dignidad de la persona."
+   }
+  ]
+ },
+ "c07-causa": {
+  "titulo": "La causa del contrato",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "causa",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La causa es el motivo que justifica el contrato."
+   },
+   {
+    "id": "e2",
+    "texto": "Debe existir al formarse, mantenerse al celebrarse y subsistir durante la ejecución."
+   },
+   {
+    "id": "e3",
+    "texto": "Si falta la causa, el contrato puede ser nulo, adecuado o extinguido."
+   },
+   {
+    "id": "e4",
+    "texto": "Es nulo cuando su causa es contraria a la moral, al orden público o a las buenas costumbres."
+   },
+   {
+    "id": "e5",
+    "texto": "O cuando ambas partes lo concluyeron por un motivo ilícito o inmoral común."
+   }
+  ]
+ },
+ "c08-forma": {
+  "titulo": "La forma del contrato",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "forma",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "En materia de forma, la regla es la libertad."
+   },
+   {
+    "id": "e2",
+    "texto": "Solo son formales aquellos contratos a los que la ley les impone una forma determinada."
+   },
+   {
+    "id": "e3",
+    "texto": "Y esa formalidad rige también para las modificaciones posteriores."
+   },
+   {
+    "id": "e4",
+    "texto": "Salvo que se trate solo de estipulaciones accesorias o secundarias."
+   },
+   {
+    "id": "e5",
+    "texto": "O que exista una disposición legal que diga lo contrario."
+   }
+  ]
+ },
+ "c09-prueba": {
+  "titulo": "Cómo se prueba",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "prueba",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "¿Y si hay que probar que el contrato existió?"
+   },
+   {
+    "id": "e2",
+    "texto": "Los contratos se prueban por todos los medios aptos para llegar a una convicción razonable."
+   },
+   {
+    "id": "e3",
+    "texto": "Los que son de uso instrumental no pueden probarse solo por testigos."
+   },
+   {
+    "id": "e4",
+    "texto": "Pero cuando la formalidad es a fines probatorios, se admiten otros medios."
+   },
+   {
+    "id": "e5",
+    "texto": "Incluso testigos, si hay imposibilidad de obtener la prueba de la formalidad."
+   }
+  ]
+ },
+ "c10-efectos": {
+  "titulo": "Los efectos del contrato",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "efectos",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Un contrato tiene efecto entre las partes contratantes."
+   },
+   {
+    "id": "e2",
+    "texto": "Como regla, no lo tiene respecto de terceros."
+   },
+   {
+    "id": "e3",
+    "texto": "No hace surgir obligaciones para terceros."
+   },
+   {
+    "id": "e4",
+    "texto": "Ni los terceros pueden invocarlo para obligar a las partes a algo que no convinieron."
+   },
+   {
+    "id": "e5",
+    "texto": "La excepción son los casos previstos expresamente por la ley."
+   }
+  ]
+ },
+ "c11-obra": {
+  "titulo": "Contrato de obra y servicios",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "obra",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Acá el Código une dos contratos en un mismo artículo: el mil doscientos cincuenta y uno."
+   },
+   {
+    "id": "e2",
+    "texto": "Hay contrato de obra o de servicios cuando alguien, actuando independientemente, se obliga a favor de otra."
+   },
+   {
+    "id": "e3",
+    "texto": "La otra parte se llama comitente."
+   },
+   {
+    "id": "e4",
+    "texto": "Se obliga a realizar una obra material o intelectual, o a proveer un servicio."
+   },
+   {
+    "id": "e5",
+    "texto": "Y esa obra o servicio se hace mediante una retribución."
+   },
+   {
+    "id": "e6",
+    "texto": "Es un contrato gratuito solo si las partes así lo pactan."
+   }
+  ]
+ },
+ "c12-servicio": {
+  "titulo": "Qué puede ser un servicio",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "servicios",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El artículo setecientos setenta y cuatro dice qué puede ser la prestación de un servicio."
+   },
+   {
+    "id": "e2",
+    "texto": "Realizar cierta actividad con la diligencia apropiada, sin importar el éxito."
+   },
+   {
+    "id": "e3",
+    "texto": "Procurar al acreedor cierto resultado concreto."
+   },
+   {
+    "id": "e4",
+    "texto": "O procurar un resultado eficaz prometido."
+   },
+   {
+    "id": "e5",
+    "texto": "Ese último caso es la cláusula llave en mano o producto en mano."
+   }
+  ]
+ },
+ "c13-compraventa": {
+  "titulo": "La compraventa",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "compraventa",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La compraventa es el contrato más usado de todos."
+   },
+   {
+    "id": "e2",
+    "texto": "El artículo mil ciento veintitrés la define en una sola frase."
+   },
+   {
+    "id": "e3",
+    "texto": "Hay compraventa si una parte se obliga a transferir la propiedad de una cosa."
+   },
+   {
+    "id": "e4",
+    "texto": "Y la otra se obliga a pagar un precio en dinero."
+   },
+   {
+    "id": "e5",
+    "texto": "Sus normas se aplican supletoriamente a otros contratos que transfieren derechos."
+   }
+  ]
+ },
+ "c14-locacion": {
+  "titulo": "La locación",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "locacion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La locación está en el artículo mil ciento ochenta y siete."
+   },
+   {
+    "id": "e2",
+    "texto": "Hay locación si una parte se obliga a otorgar a otra el uso y goce temporario de una cosa."
+   },
+   {
+    "id": "e3",
+    "texto": "A cambio del pago de un precio en dinero."
+   },
+   {
+    "id": "e4",
+    "texto": "Si es un inmueble, el contrato debe hacerse por escrito."
+   },
+   {
+    "id": "e5",
+    "texto": "Esa regla vale también para sus prórrogas y modificaciones."
+   }
+  ]
+ },
+ "c15-plazo": {
+  "titulo": "El plazo mínimo de la locación",
+  "capitulo": "Capítulo 12 · Contratos",
+  "tipo": "plazo",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La ley fija un plazo mínimo para la locación de inmuebles."
+   },
+   {
+    "id": "e2",
+    "texto": "Pero hay excepciones importantes."
+   },
+   {
+    "id": "e3",
+    "texto": "No se aplica a la sede de una embajada, consulado u organismo internacional."
+   },
+   {
+    "id": "e4",
+    "texto": "Tampoco a la habitación con muebles con fines de turismo o descanso."
+   },
+   {
+    "id": "e5",
+    "texto": "Ni a la guarda de cosas, ni a la exposición en un predio ferial."
+   }
+  ]
+ },
+ "t01-concepto": {
+  "titulo": "Qué es un título valor",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "definicion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Un título valor es un documento que incorpora un derecho."
+   },
+   {
+    "id": "e2",
+    "texto": "Quien lo tiene puede ejercer el derecho que el documento representa."
+   },
+   {
+    "id": "e3",
+    "texto": "Cartular significa que está apoyado materialmente en papel."
+   },
+   {
+    "id": "e4",
+    "texto": "Y tiene tres caracteres: necesidad, literalidad y formalidad."
+   },
+   {
+    "id": "e5",
+    "texto": "Si le falta alguno de esos requisitos esenciales, no produce efecto."
+   }
+  ]
+ },
+ "t02-caracteres": {
+  "titulo": "Los tres caracteres",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "caracteres",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El primero es la necesidad."
+   },
+   {
+    "id": "e2",
+    "texto": "Se requiere tener materialmente el documento para ejercer el derecho."
+   },
+   {
+    "id": "e3",
+    "texto": "El segundo es la literalidad."
+   },
+   {
+    "id": "e4",
+    "texto": "El tenor literal del documento determina el alcance de los derechos y obligaciones."
+   },
+   {
+    "id": "e5",
+    "texto": "El tercero es la formalidad."
+   },
+   {
+    "id": "e6",
+    "texto": "Debe contener los requisitos que la ley exige, y si no los contiene, no produce efecto."
+   }
+  ]
+ },
+ "t03-clases": {
+  "titulo": "Clases de títulos",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "clases",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Según la forma de transmisión, los títulos de crédito se clasifican en varios tipos."
+   },
+   {
+    "id": "e2",
+    "texto": "Al portador, que se transmiten con la entrega."
+   },
+   {
+    "id": "e3",
+    "texto": "A la orden, que se transmiten por endoso."
+   },
+   {
+    "id": "e4",
+    "texto": "Y nominativos, que requieren inscripción en un registro."
+   },
+   {
+    "id": "e5",
+    "texto": "Cada uno tiene su propia forma de circular."
+   }
+  ]
+ },
+ "t04-cheque": {
+  "titulo": "El cheque común",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "cheque",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El cheque común es un instrumento de pago."
+   },
+   {
+    "id": "e2",
+    "texto": "Lo regula la ley veinticuatro mil cuatrocientos cincuenta y dos."
+   },
+   {
+    "id": "e3",
+    "texto": "Es una orden pura y simple de pagar una suma de dinero."
+   },
+   {
+    "id": "e4",
+    "texto": "Se libra contra un banco donde el librador tiene fondos en cuenta corriente."
+   },
+   {
+    "id": "e5",
+    "texto": "O tiene autorización expresa para girar en descubierto."
+   }
+  ]
+ },
+ "t05-requisitos": {
+  "titulo": "Los requisitos del cheque",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "requisitos",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El artículo dos de la ley enumera lo que el cheque debe contener."
+   },
+   {
+    "id": "e2",
+    "texto": "La denominación cheque inserta en su texto."
+   },
+   {
+    "id": "e3",
+    "texto": "Un número de orden impreso en el cuerpo del cheque."
+   },
+   {
+    "id": "e4",
+    "texto": "El lugar y la fecha de creación."
+   },
+   {
+    "id": "e5",
+    "texto": "El nombre de la entidad financiera girada y el domicilio de pago."
+   },
+   {
+    "id": "e6",
+    "texto": "La firma del librador. Sin firma, no hay cheque."
+   }
+  ]
+ },
+ "t06-letras-numeros": {
+  "titulo": "Letras contra números",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "conflicto",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El cheque lleva el importe escrito dos veces: en letras y en números."
+   },
+   {
+    "id": "e2",
+    "texto": "¿Qué pasa si no coinciden?"
+   },
+   {
+    "id": "e3",
+    "texto": "La ley resuelve el conflicto con una regla clara."
+   },
+   {
+    "id": "e4",
+    "texto": "Cuando la cantidad escrita en letras difiere de la expresada en números, se está por la primera."
+   },
+   {
+    "id": "e5",
+    "texto": "Es decir, valen las letras."
+   }
+  ]
+ },
+ "t07-rechazo": {
+  "titulo": "Cuándo se rechaza",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "rechazo",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Un cheque puede volver rechazado por varias causas."
+   },
+   {
+    "id": "e2",
+    "texto": "Falta de fondos en la cuenta del librador."
+   },
+   {
+    "id": "e3",
+    "texto": "Falta de requisitos esenciales en el propio documento."
+   },
+   {
+    "id": "e4",
+    "texto": "Alteraciones en el texto del cheque."
+   },
+   {
+    "id": "e5",
+    "texto": "Orden de no pagar, o irregularidad en el endoso."
+   }
+  ]
+ },
+ "t08-plazo": {
+  "titulo": "El plazo para cobrarlo",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "plazo",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El cheque es siempre pagadero a la vista."
+   },
+   {
+    "id": "e2",
+    "texto": "La única fecha que tiene es la de su creación."
+   },
+   {
+    "id": "e3",
+    "texto": "Si fue librado en el país, hay treinta días para presentarlo."
+   },
+   {
+    "id": "e4",
+    "texto": "Si fue librado en el extranjero y es pagadero en Argentina, hay sesenta días."
+   },
+   {
+    "id": "e5",
+    "texto": "Pasado ese plazo, el cheque pierde fuerza."
+   }
+  ]
+ },
+ "t09-cruzado": {
+  "titulo": "El cheque cruzado",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "cruzado",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El cheque cruzado se identifica con dos barras paralelas en el anverso."
+   },
+   {
+    "id": "e2",
+    "texto": "No puede cobrarse por ventanilla."
+   },
+   {
+    "id": "e3",
+    "texto": "Solo puede cobrarse a través de un banco, mediante depósito en una cuenta."
+   },
+   {
+    "id": "e4",
+    "texto": "Es una forma de trazabilidad: obliga a que quede registro de quién lo cobró."
+   },
+   {
+    "id": "e5",
+    "texto": "Es útil cuando el cheque circula entre desconocidos."
+   }
+  ]
+ },
+ "t10-diferido": {
+  "titulo": "El cheque de pago diferido",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "diferido",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El cheque de pago diferido es distinto: es un instrumento de crédito."
+   },
+   {
+    "id": "e2",
+    "texto": "No se paga a la vista, sino en una fecha posterior."
+   },
+   {
+    "id": "e3",
+    "texto": "El plazo no puede ser menor a treinta días."
+   },
+   {
+    "id": "e4",
+    "texto": "Y tiene un registro propio, obligatorio."
+   },
+   {
+    "id": "e5",
+    "texto": "Sus diferencias con el cheque común son varias y muy importantes."
+   }
+  ]
+ },
+ "t11-letra": {
+  "titulo": "La letra de cambio",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "letra",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La letra de cambio es otro título de crédito a la orden."
+   },
+   {
+    "id": "e2",
+    "texto": "Es abstracta, formal y completa."
+   },
+   {
+    "id": "e3",
+    "texto": "Contiene una promesa incondicionada de hacer pagar una suma determinada de dinero."
+   },
+   {
+    "id": "e4",
+    "texto": "Vincula solidariamente a todos los firmantes."
+   },
+   {
+    "id": "e5",
+    "texto": "Está regulada en el decreto ley cinco mil novecientos sesenta y cinco."
+   }
+  ]
+ },
+ "t12-pagare": {
+  "titulo": "El pagaré",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "pagare",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El pagaré es un título de crédito a la orden, abstracto, formal y completo."
+   },
+   {
+    "id": "e2",
+    "texto": "Contiene una promesa incondicionada de pagar una suma determinada de dinero."
+   },
+   {
+    "id": "e3",
+    "texto": "A diferencia de la letra de cambio, tuvo gran aceptación en nuestro país."
+   },
+   {
+    "id": "e4",
+    "texto": "Los sujetos son el suscriptor, que lo libra, y el beneficiario, que lo recibe."
+   },
+   {
+    "id": "e5",
+    "texto": "También intervienen endosantes y endosatarios."
+   }
+  ]
+ },
+ "t13-sujetos-cheque": {
+  "titulo": "Los sujetos del cheque",
+  "capitulo": "Capítulo 14 · Títulos valores",
+  "tipo": "sujetos",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "En el cheque intervienen tres sujetos."
+   },
+   {
+    "id": "e2",
+    "texto": "El librador es el titular de la cuenta corriente bancaria."
+   },
+   {
+    "id": "e3",
+    "texto": "El girado es el banco contra el que se libra."
+   },
+   {
+    "id": "e4",
+    "texto": "Y el beneficiario es quien lo recibe y lo cobra."
+   },
+   {
+    "id": "e5",
+    "texto": "Si falta alguno de ellos, el título no funciona."
+   }
+  ]
+ },
+ "k01-asimetria": {
+  "titulo": "La asimetría del consumo",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "asimetria",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Pensá en lo que pasa cuando se corta la luz o el gas."
+   },
+   {
+    "id": "e2",
+    "texto": "No podés discutir el precio, ni exigir una reparación inmediata."
+   },
+   {
+    "id": "e3",
+    "texto": "El consumidor está, en la mayoría de los casos, compelido a adquirir productos de primera necesidad."
+   },
+   {
+    "id": "e4",
+    "texto": "Frente a un proveedor que tiene mucha más información y poder."
+   },
+   {
+    "id": "e5",
+    "texto": "Esa asimetría es la que el derecho del consumidor viene a corregir."
+   }
+  ]
+ },
+ "k02-constitucion": {
+  "titulo": "El artículo 42",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "constitucion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La Constitución Nacional no se quedó callada."
+   },
+   {
+    "id": "e2",
+    "texto": "El artículo cuarenta y dos establece la protección de los consumidores."
+   },
+   {
+    "id": "e3",
+    "texto": "Reconoce el derecho a la protección de la salud, la seguridad y los intereses económicos."
+   },
+   {
+    "id": "e4",
+    "texto": "Y el derecho a una información adecuada y veraz."
+   },
+   {
+    "id": "e5",
+    "texto": "También a la libertad de elección y a condiciones de trato equitativo y digno."
+   }
+  ]
+ },
+ "k03-leyes": {
+  "titulo": "Las tres leyes",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "leyes",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Para cumplir ese mandato se dictaron varias leyes."
+   },
+   {
+    "id": "e2",
+    "texto": "La ley veinticuatro mil doscientos cuarenta, de Defensa del Consumidor."
+   },
+   {
+    "id": "e3",
+    "texto": "La ley veinticinco mil ciento cincuenta y seis, de Defensa de la Competencia."
+   },
+   {
+    "id": "e4",
+    "texto": "Y la ley veinte mil seiscientos ochenta, de Abastecimiento."
+   },
+   {
+    "id": "e5",
+    "texto": "Cada una cubre un aspecto distinto del mismo problema."
+   }
+  ]
+ },
+ "k04-conceptos": {
+  "titulo": "Consumidor y proveedor",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "definicion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El Código Civil y Comercial define la relación de consumo."
+   },
+   {
+    "id": "e2",
+    "texto": "Es el vínculo jurídico entre un proveedor y un consumidor."
+   },
+   {
+    "id": "e3",
+    "texto": "Consumidor es la persona humana o jurídica que adquiere o utiliza bienes o servicios."
+   },
+   {
+    "id": "e4",
+    "texto": "En forma gratuita u onerosa, como destinatario final."
+   },
+   {
+    "id": "e5",
+    "texto": "En beneficio propio o de su grupo familiar o social."
+   }
+  ]
+ },
+ "k05-proveedor": {
+  "titulo": "Quién es el proveedor",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "proveedor",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Proveedor es toda persona física o jurídica."
+   },
+   {
+    "id": "e2",
+    "texto": "Puede ser de naturaleza pública o privada."
+   },
+   {
+    "id": "e3",
+    "texto": "Y debe desarrollar de manera profesional actividades de producción, montaje, creación, construcción, transformación, importación, concesión de marca, distribución y comercialización."
+   },
+   {
+    "id": "e4",
+    "texto": "O prestación de servicios a consumidores o usuarios."
+   },
+   {
+    "id": "e5",
+    "texto": "La ley lo alcanza aunque actúe detrás de una sociedad."
+   }
+  ]
+ },
+ "k06-obligaciones": {
+  "titulo": "Las obligaciones del proveedor",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "obligaciones",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Los proveedores deben abstenerse de prácticas abusivas."
+   },
+   {
+    "id": "e2",
+    "texto": "Y garantizar a los consumidores tres cosas."
+   },
+   {
+    "id": "e3",
+    "texto": "Primero, trato digno: no ponerlos en situaciones vergonzantes, vejatorias o intimidatorias."
+   },
+   {
+    "id": "e4",
+    "texto": "Segundo, trato equitativo y no discriminatorio."
+   },
+   {
+    "id": "e5",
+    "texto": "Tercero, libertad de contratar."
+   }
+  ]
+ },
+ "k07-publicidad": {
+  "titulo": "La publicidad engañosa",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "publicidad",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Está prohibida toda publicidad que contenga indicaciones falsas."
+   },
+   {
+    "id": "e2",
+    "texto": "O que omita datos esenciales sobre el producto."
+   },
+   {
+    "id": "e3",
+    "texto": "O que induzca a error sobre la naturaleza del bien o servicio."
+   },
+   {
+    "id": "e4",
+    "texto": "También la que simule condiciones que no existen, o la que sea abusiva."
+   },
+   {
+    "id": "e5",
+    "texto": "La publicidad integra el contrato: lo que dice el aviso, obliga."
+   }
+  ]
+ },
+ "k08-clausulas": {
+  "titulo": "Las cláusulas abusivas",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "clausulas",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Una cláusula abusiva es la que impone una desventaja desproporcionada al consumidor."
+   },
+   {
+    "id": "e2",
+    "texto": "Hay tres casos especialmente importantes."
+   },
+   {
+    "id": "e3",
+    "texto": "Las que importan una renuncia o restricción de sus derechos."
+   },
+   {
+    "id": "e4",
+    "texto": "Las que limitan o excluyen la responsabilidad del proveedor por daños."
+   },
+   {
+    "id": "e5",
+    "texto": "Frente a una de ellas, el consumidor puede pedir la nulidad judicialmente."
+   }
+  ]
+ },
+ "k09-herramientas": {
+  "titulo": "Las herramientas del consumidor",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "herramientas",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El consumidor no está indefenso: tiene herramientas concretas."
+   },
+   {
+    "id": "e2",
+    "texto": "Ante una cláusula abusiva, puede pedir la nulidad ante la justicia."
+   },
+   {
+    "id": "e3",
+    "texto": "Ante un incumplimiento, puede exigir el cumplimiento o la reparación."
+   },
+   {
+    "id": "e4",
+    "texto": "Y cuenta con un procedimiento administrativo de reclamo."
+   },
+   {
+    "id": "e5",
+    "texto": "Con sanciones para el proveedor que no cumple."
+   }
+  ]
+ },
+ "k10-fuera-local": {
+  "titulo": "Compras fuera del local",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "revocacion",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Hay un caso especial: los contratos celebrados fuera del establecimiento."
+   },
+   {
+    "id": "e2",
+    "texto": "Por ejemplo, cuando un vendedor te visita en tu casa."
+   },
+   {
+    "id": "e3",
+    "texto": "O cuando comprás por teléfono o por internet."
+   },
+   {
+    "id": "e4",
+    "texto": "Ahí el consumidor tiene derecho a revocar el contrato."
+   },
+   {
+    "id": "e5",
+    "texto": "Sin penalidad y sin expresar el motivo."
+   }
+  ]
+ },
+ "k11-sanciones": {
+  "titulo": "El procedimiento y las sanciones",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "sanciones",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "El artículo cuarenta y cinco de la ley fija el procedimiento administrativo."
+   },
+   {
+    "id": "e2",
+    "texto": "La autoridad de aplicación puede sancionar al proveedor."
+   },
+   {
+    "id": "e3",
+    "texto": "Las sanciones van desde multas hasta el decomiso de las mercaderías."
+   },
+   {
+    "id": "e4",
+    "texto": "También la publicación de la resolución que impone la multa."
+   },
+   {
+    "id": "e5",
+    "texto": "Y la obligación de cesar en la conducta violatoria."
+   }
+  ]
+ },
+ "k12-servicios-publicos": {
+  "titulo": "Los servicios públicos",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "servicios",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "Un servicio público es el conjunto de prestaciones que el Estado asegura a la población."
+   },
+   {
+    "id": "e2",
+    "texto": "Para que haya igualdad y no dependa de cuánto puedas pagar."
+   },
+   {
+    "id": "e3",
+    "texto": "Los entes reguladores son organismos que controlan a las empresas prestadoras."
+   },
+   {
+    "id": "e4",
+    "texto": "El ENRE regula la electricidad, y el ENTE la regulación de gas."
+   },
+   {
+    "id": "e5",
+    "texto": "Sus funciones: controlar, fiscalizar y prevenir conflictos."
+   }
+  ]
+ },
+ "k13-competencia": {
+  "titulo": "Defensa de la Competencia",
+  "capitulo": "Capítulo 15 · Defensa del consumidor",
+  "tipo": "competencia",
+  "escenas": [
+   {
+    "id": "e1",
+    "texto": "La ley veinticinco mil ciento cincuenta y seis protege otro bien: la competencia."
+   },
+   {
+    "id": "e2",
+    "texto": "Sanciona las conductas que tengan por objeto limitar, falsear o distorsionar la competencia."
+   },
+   {
+    "id": "e3",
+    "texto": "O que constituyan abuso de posición dominante en el mercado."
+   },
+   {
+    "id": "e4",
+    "texto": "La autoridad puede aplicar multas y ordenar el cese de la conducta."
+   },
+   {
+    "id": "e5",
+    "texto": "Y también regular las concentraciones económicas."
+   }
+  ]
+ }
+}

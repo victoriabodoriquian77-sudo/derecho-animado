@@ -1,0 +1,29 @@
+{
+  "name": "graphic-motions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Audio a motion graphics con Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts MotionGraphics out/final.mp4",
+    "still": "remotion still src/index.ts MotionGraphics",
+    "upgrade": "remotion upgrade",
+    "transcribe": "node scripts/audio-to-captions.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/zod-types": "^4.0.547",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

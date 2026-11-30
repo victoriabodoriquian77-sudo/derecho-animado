@@ -1,0 +1,1378 @@
+
+
+===== PAGINA 1 =====
+165
+12CAPÍTULO
+122  CONTRATOSAntes de comenzar a desarrollar el tema de los contratos, esbozaremos algunos conceptos generales para su mejor comprensión.IntroducciónEl Código regula los contratos civiles, comerciales y de consumo. Se reconocen tres modalidades de contratación: a) Contratos discrecionales o de negociación individual (artículos 957 y siguientes).b) Contratos por adhesión a cláusulas generales predispuestas (artículos 984 a 989). c) Contratos de consumo y relación de consumo (artículos 1092 a 1122 y 1384 a 1389).a) Contratos de negociación individual
+Concepto
+El Código Civil y Comercial de la Nación define a los contratos en su artículo 957: 
+Definición. Contrato es el acto jurídico mediante el cual dos o más partes manifiestan su 
+consentimiento para crear, regular, modificar, transferir o extinguir relaciones jurídicas 
+patrimoniales.
+Estamos hablando de los contratos de negociación individual que se caracterizan porque existe la 
+libertad de contratación. Las partes son libres para celebrar un contrato y determinar su contenido, 
+en tanto este no contravenga los límites impuestos por la ley, el orden público, la moral y las buenas 
+costumbres.
+El contrato válidamente celebrado es obligatorio para las partes. Su contenido sólo puede ser mo-
+dificado o extinguido por acuerdo de partes o en los supuestos en que la ley lo prevé, es decir que 
+genera un efecto vinculante para las partes.
+De acuerdo a esto los jueces no tienen facultades para modificar las estipulaciones de los contratos, 
+a excepción de que sea a pedido de una de las partes cuando lo autoriza la ley, o de oficio cuando 
+se afecta, de modo manifiesto, el orden público.
+Rige el principio de buena fe contractual, que determina que los contratos deben celebrarse, in-
+terpretarse y ejecutarse de buena fe. Obligan no sólo a lo que está formalmente expresado, sino a 
+todas las consecuencias que puedan considerarse comprendidas en ellos, con los alcances en que 
+razonablemente se habría obligado un contratante cuidadoso y previsor.
+Las normas legales relativas a los contratos son supletorias de la voluntad de las partes, a menos 
+que de su modo de expresión, de su contenido, o de su contexto, resulte su carácter indisponible.
+Cuando concurren disposiciones de este Código y de alguna ley especial, las normas se aplican con 
+el siguiente orden de prelación:
+a) normas indisponibles de la ley especial y de este Código;
+b) normas particulares del contrato;
+c) normas supletorias de la ley especial;
+Relaciones jurídicas excluidas de la regulación comercial
+12
+166
+d) normas supletorias de este Código.
+Integración del contrato. El contenido del contrato 
+se integra con:
+a) las normas indisponibles, que se aplican en sus-
+titución de las cláusulas incompatibles con ellas;
+b) las normas supletorias;
+c) los usos y prácticas del lugar de celebración, en 
+cuanto sean aplicables porque hayan sido declara-
+dos obligatorios por las partes o porque sean am-
+pliamente conocidos y regularmente observados 
+en el ámbito en que se celebra el contrato, excepto 
+que su aplicación sea irrazonable.
+Los derechos resultantes de los contratos integran 
+el derecho de propiedad del contratante.
+Clasificación de los contratos
+Contratos unilaterales y bilaterales. Los contratos son unilaterales cuando una de las partes 
+se obliga hacia la otra sin que ésta quede obligada. Son bilaterales cuando las partes se obligan 
+recíprocamente la una hacia la otra. Las normas de los contratos bilaterales se aplican supleto-
+riamente a los contratos plurilaterales.
+Contratos a título oneroso y a título gratuito. Los contratos son a título oneroso cuando las 
+ventajas que procuran a una de las partes les son concedidas por una prestación que ella ha 
+hecho o se obliga a hacer a la otra. Son a título gratuito cuando aseguran a uno o a otro de los 
+contratantes alguna ventaja, independiente de toda prestación a su cargo.
+Contratos conmutativos y aleatorios. Los contratos a título oneroso son conmutativos cuando 
+las ventajas para todos los contratantes son ciertas. Son aleatorios, cuando las ventajas o las 
+pérdidas, para uno de ellos o para todos, dependen de un acontecimiento incierto.
+Contratos formales. Los contratos para los cuales la ley exige una forma para su validez, son 
+nulos si tal solemnidad no ha sido satisfecha. Cuando la forma requerida para los contratos, lo 
+es sólo para que éstos produzcan sus efectos propios, sin sanción de nulidad, no quedan conclui-
+dos como tales mientras no se ha otorgado el instrumento previsto, pero valen como contratos 
+en los que las partes se obligaron a cumplir con la expresada formalidad. Cuando la ley o las 
+partes no imponen una forma determinada, ésta debe constituir sólo un medio de prueba de la 
+celebración del contrato.
+Contratos nominados e innominados. Los contratos son nominados e innominados según que 
+la ley los regule especialmente o no. Los contratos innominados están regidos, en el siguiente 
+orden, por:
+a) la voluntad de las partes;
+b) las normas generales sobre contratos y obligaciones;
+c) los usos y prácticas del lugar de celebración;
+d) las disposiciones correspondientes a los contratos nominados afines que son compatibles y 
+se adecuan a su finalidad.
+Por Quino
+
+
+===== PAGINA 2 =====
+167
+12CAPÍTULO
+12Formación del consentimientoConsentimiento, oferta y aceptación: Los contratos se concluyen con la recepción de la aceptación de una oferta o por una conducta de las partes que sea suficiente para demostrar la existencia de un acuerdo.Podemos definir la oferta como la manifestación dirigida a persona determinada o determinable, con la intención de obligarse y con las precisiones necesarias para establecer los efectos que debe producir de ser aceptada.Una vez realizada la oferta obliga al proponente, a no ser que lo contrario resulte de sus términos, de la naturaleza del negocio o de las circunstancias del caso.La oferta hecha a una persona presente o la formulada por un medio de comunicación instantáneo, sin fijación de plazo, sólo puede ser aceptada inmediatamente.Cuando se hace a una persona que no está presente, sin fijación de plazo para la aceptación, el pro-ponente queda obligado hasta el momento en que puede razonablemente esperarse la recepción 
+de la respuesta, expedida por los medios usuales de comunicación.
+Los plazos de vigencia de la oferta comienzan a correr desde la fecha de su recepción, excepto que 
+contenga una previsión diferente.
+Puede retractarse la oferta dirigida a una persona determinada si la comunicación de su retiro es 
+recibida por el destinatario antes o al mismo tiempo que la oferta.
+Si el contrato ha de ser celebrado por varias partes, y la oferta emana de distintas personas, o es 
+dirigida a varios destinatarios, no hay contrato sin el consentimiento de todos los interesados, 
+excepto que la convención o la ley autoricen a la mayoría de ellos para celebrarlo en nombre de 
+todos o permitan su conclusión sólo entre quienes lo han consentido.
+Pero para que el contrato se concluya, la aceptación debe expresar la plena conformidad con la 
+oferta. Cualquier modificación a la oferta que su destinatario hace al manifestar su aceptación, no 
+vale como tal, sino que importa la propuesta de un nuevo contrato, pero las modificaciones pueden 
+ser admitidas por el oferente si lo comunica de inmediato al aceptante.
+Existen distintas formas de aceptación. Toda declaración o acto del destinatario que revela con-
+formidad con la oferta constituye aceptación. El silencio importa aceptación sólo cuando existe el 
+deber de expedirse, el que puede resultar de la voluntad de las partes, de los usos o de las prácticas 
+que las partes hayan establecido entre ellas, o de una relación entre el silencio actual y las decla-
+raciones precedentes.
+La aceptación perfecciona el contrato:
+a) entre presentes, cuando es manifestada;
+b) entre ausentes, si es recibida por el proponente durante el plazo de vigencia de la oferta.
+La aceptación puede ser retractada si la comunicación de su retiro es recibida por el destinatario 
+antes o al mismo tiempo que ella.
+b) Contratos por adhesión a cláusulas generales predispuestas
+Este contrato regulado por el nuevo Código, no estaba previsto en los Códigos anteriores.
+Relaciones jurídicas excluidas de la regulación comercial
+12
+168
+Concepto
+El artículo 984 del Código Civil y Comercial de la Nación establece: 
+El contrato por adhesión es aquel mediante el cual uno de los contratantes adhiere a cláusulas 
+generales predispuestas unilateralmente, por la otra parte o por un tercero, sin que el adherente 
+haya participado en su redacción.
+Requisitos
+Las cláusulas generales predispuestas deben ser comprensibles y autosuficientes.
+La redacción debe ser clara, completa y fácilmente legible.
+Se tienen por no convenidas aquellas que efectúan un reenvío a textos o documentos que no se 
+facilitan a la contraparte del predisponente, previa o simultáneamente a la conclusión del contrato.
+La presente disposición es aplicable a la contratación telefónica, electrónica u otras similares.
+Pueden negociarse cláusulas particulares, las que negociadas individualmente, amplían, limitan, 
+suprimen o interpretan una cláusula general. En caso de incompatibilidad entre cláusulas generales 
+y particulares, prevalecen estas últimas.
+Cláusulas abusivas
+En los contratos por adhesión se deben tener por no escritas:
+a) las cláusulas que desnaturalizan las obligaciones del predisponente;
+b) las que importan renuncia o restricción a los derechos del adherente, o amplían derechos del 
+predisponente que resultan de normas supletorias;
+c) las que por su contenido, redacción o presentación, no son razonablemente previsibles.
+En las tratativas contractuales, rigen los siguientes principios:
+Por Eneko
+Libertad de negociación: Las partes son libres para 
+promover tratativas dirigidas a la formación del con-
+trato, y para abandonarlas en cualquier momento.
+Deber de buena fe: Durante las tratativas prelimina-
+res, y aunque no se haya formulado una oferta, las 
+partes deben obrar de buena fe para no frustrarlas 
+injustificadamente. El incumplimiento de este deber 
+genera la responsabilidad de resarcir el daño que 
+sufra el afectado por haber confiado, sin su culpa, en 
+la celebración del contrato.
+Deber de confidencialidad: Si durante las negociacio-
+nes, una de las partes facilita a la otra una información 
+con carácter confidencial, el que la recibió tiene el 
+deber de no revelarla y de no usarla inapropiada-
+mente en su propio interés. La parte que incumple 
+este deber queda obligada a reparar el daño sufrido 
+por la otra y, si ha obtenido una ventaja indebida de 
+
+===== PAGINA 3 =====
+169
+12CAPÍTULO
+12la información confidencial, queda obligada a indemnizar a la otra parte en la medida de su propio enriquecimiento.Cartas de intenciónLos instrumentos mediante los cuales una parte, o todas ellas, expresan un consentimiento para negociar sobre ciertas bases, limitado a cuestiones relativas a un futuro contrato, son de interpre-tación restrictiva. Sólo tienen la fuerza obligatoria de la oferta si cumplen sus requisitos.Objeto de los contratosEl objeto del contrato debe ser lícito, posible, determinado o determinable, susceptible de valoración económica y corresponder a un interés de las partes, aun cuando éste no sea patrimonial.No pueden ser objeto de los contratos los hechos que son imposibleso están prohibidos por las leyes, son contrarios a la moral, al orden público, a la dignidad de la persona humana, o lesivos de los derechos ajenos; ni los bienes que por un motivo especial se prohíbe que lo sean. 
+Cuando el objeto se refiere a bienes, éstos deben estar determinados en su especie o género según 
+sea el caso, aunque no lo estén en su cantidad, si ésta puede ser determinada. Es determinable 
+cuando se establecen los criterios suficientes para su individualización.
+Los bienes futuros también pueden ser objeto de los contratos. 
+Los bienes ajenos pueden ser objeto de los contratos. Si el que promete transmitirlos no ha ga-
+rantizado el éxito de la promesa, sólo está obligado a emplear los medios necesarios para que la 
+prestación se realice y, si por su culpa, el bien no se transmite, debe reparar los daños causados. 
+Debe también indemnizarlos cuando ha garantizado la promesa y ésta no se cumple.
+El que ha contratado sobre bienes ajenos como propios es responsable de los daños si no hace 
+entrega de ellos.
+Los bienes litigiosos, gravados, o sujetos a medidas cautelares, pueden ser objeto de los contratos, 
+sin perjuicio de los derechos de terceros.
+Causa de los contratos
+La causa debe existir en la formación del contrato y durante su celebración y subsistir durante su eje-
+cución. La falta de causa da lugar, según los casos, a la nulidad, adecuación o extinción del contrato.
+El contrato es nulo cuando:
+a) su causa es contraria a la moral, al orden público o a las buenas costumbres;
+b) ambas partes lo han concluido por un motivo ilícito o inmoral común. Si sólo una de ellas ha 
+obrado por un motivo ilícito o inmoral, no tiene derecho a invocar el contrato frente a la otra, 
+pero ésta puede reclamar lo que ha dado, sin obligación de cumplir lo que ha ofrecido.
+Forma de los contratos
+Existe la libertad de formas. Sólo son formales los contratos a los cuales la ley les impone una forma 
+determinada.
+Relaciones jurídicas excluidas de la regulación comercial
+12
+170
+La formalidad exigida para la celebración del contrato rige también para las modificaciones ulterio-
+res que le sean introducidas, excepto que ellas versen solamente sobre estipulaciones accesorias 
+o secundarias, o que exista disposición legal en contrario.
+Dentro de las formalidades la ley exige que sean otorgados por escritura pública:
+a) los contratos que tienen por objeto la adquisición, modificación o extinción de derechos reales 
+sobre inmuebles. Quedan exceptuados los casos en que el acto es realizado mediante subasta 
+proveniente de ejecución judicial o administrativa;
+b) los contratos que tienen por objeto derechos dudosos o litigiosos sobre inmuebles;
+c) todos los actos que sean accesorios de otros contratos otorgados en escritura pública;
+d) los demás contratos que, por acuerdo de partes o disposición de la ley, deben ser otorgados en 
+escritura pública.
+Prueba de los contratos
+Los contratos pueden ser probados por todos los medios aptos para llegar a una razonable convic-
+ción según las reglas de la sana crítica, y con arreglo a lo que disponen las leyes procesales, excepto 
+disposición legal que establezca un medio especial.
+Los contratos que sean de uso instrumentar no pueden ser probados exclusivamente por testigos.
+Respecto de los contratos en los cuales la formalidad es requerida a los fines probatorios pueden 
+ser probados por otros medios, inclusive por testigos, si hay imposibilidad de obtener la prueba 
+de haber sido cumplida la formalidad o si existe principio de prueba instrumental, o comienzo de 
+ejecución.
+Se considera principio de prueba instrumental cualquier instrumento que emane de la otra parte, 
+de su causante o de parte interesada en el asunto, que haga verosímil la existencia del contrato.
+Efectos de los contratos
+Como regla general debemos decir que el contrato sólo tiene efecto entre las partes contratantes; 
+no lo tiene con respecto a terceros, excepto en los casos previstos por la ley.
+No hace surgir obligaciones a cargo de terceros, ni los terceros tienen derecho a invocarlo para 
+hacer recaer sobre las partes obligaciones que éstas no han convenido, excepto disposición legal.
+c) Contratos de consumo y relación de consumo 
+La relación de consumo y el contrato de consumo están definidos en el Código Civil y Comercial 
+de la Nación.
+Este tema será desarrollado en el Capítulo 15, por lo que nos remitimos a lo que allí expondremos.
+Analizaremos a continuación algunos contratos en particular.
+
+===== PAGINA 4 =====
+171
+12CAPÍTULO
+12Contratos de obra y serviciosDisposiciones comunes a ambos contratos ConceptoEl Código Civil y Comercial de la Nación desarrolla ambos contratos y los define en el artículo 1251 diciendo:Hay contrato de obra o de servicios cuando una persona, según el caso el contratista o el prestador de servicios, actuando independientemente, se obliga a favor de otra, llamada comitente, a realizar una obra material o intelectual o a proveer un servicio mediante una retribución.El contrato es gratuito si las partes así lo pactan o cuando por las circunstancias del caso puede presumirse la intención de beneficiar.)&Ɯ  &Ń+!") ,+1/1,
+Si existiesen dudas sobre la calificación del contrato, se entiende que hay contrato de servicios
+cuando la obligación de hacer consiste en realizar cierta actividad independiente de su eficacia.
+Mientras, se considera que el contrato es de obra cuando se promete un resultado eficaz, reprodu-
+cible o susceptible de entrega.
+Los servicios prestados en relación de dependencia se rigen por las normas del derecho laboral.
+La norma regula mediante la figura del contrato de servicios la situación en que una de las partes se 
+obliga a prestar un servicio y, la otra, a pagarle por ese servicio un precio en dinero. Por ello es de 
+aplicación a la situación de los profesionales independientes como prestadores del servicio propio 
+de su profesión o modo de vivir, siendo la obligación comprometida, una obligación de medios. Tal 
+es el caso de profesionales liberales como: contadores, médicos, abogados, psicólogos, etcétera. 
+Actualmente, y por las características de este contrato, se utiliza casi exclusivamente para regular 
+la actividad con los profesionales independientes, ya que la prestación de servicios a cambio de 
+una remuneración, por regla general, se encuentra regulada por la normativa del Derecho Laboral. 
+No obstante, existe en la doctrina un profundo debate respecto de la naturaleza de la relación 
+médico–paciente; abogado-cliente, etcétera. 
+Muchos consideran que se trata de un contrato de servicios, pero otros autores afirman que se trata 
+de un contrato de obra o de un mandato. 
+Para nosotras, son aplicables las normas del 
+contrato de servicios para aquellas contra-
+taciones que no se encuentren incluidas en 
+el contrato de trabajo, o sea, de personal no 
+dependiente. 
+Las características esenciales del trabajo in-
+dependiente son:
+1) El que presta el servicio o trabajo se rige 
+exclusivamente por las reglas del arte y no 
+recibe órdenes ni instrucciones de cómo 
+realizar el trabajo; Por Pali Muñoz
+ESTAMOS PERFECTAMENTE CAPACITADOS 
+PARA ADMINISTRAR ESTOS ASUNTOS 
+FERROVIARIOS
+Relaciones jurídicas excluidas de la regulación comercial
+12
+172
+2) No cumple horarios ni está sujeto a una organización que lucra con la prestación de su servicio;
+3) El contrato de servicios se encuentra regulado en las disposiciones del Código Civil y Comercial 
+y, la relación laboral por las disposiciones de las leyes del trabajo.
+4) Respecto del pago, en el contrato de servicios se percibe el mismo como honorarios y en el 
+contrato de trabajo se recibe una remuneración o salario.
+A falta de especificación respecto del modo de hacer la obra, el contratista o prestador de los ser-
+vicios elige libremente los medios de ejecución del contrato.
+El contratista o prestador de servicios puede valerse de terceros para ejecutar el servicio, excepto 
+que de lo estipulado o de la índole de la obligación resulte que fue elegido por sus cualidades para 
+realizarlo personalmente en todo o en parte. Es lo que se denomina intuitu personae, locución del 
+latín que significa en atención a la persona. Es decir que si una persona fue contratada en virtud de sus 
+habilidades o conocimientos en su arte o profesión, deberá ejecutar el contrato en forma personal. 
+En cualquier caso, conserva la dirección y la responsabilidad de la ejecución.
+Precio
+El precio de la obra o del servicio se determina por el contrato, la ley, los usos o, en su defecto, por 
+decisión judicial.
+Las leyes arancelarias no pueden cercenar la facultad de las partes de determinar el precio de las 
+obras o de los servicios. Cuando dicho precio debe ser establecido judicialmente sobre la base 
+de la aplicación de dichas leyes, su determinación debe adecuarse a la labor cumplida por el 
+prestador. Si la aplicación estricta de los aranceles locales conduce a una evidente e injustificada 
+desproporción entre la retribución resultante y la importancia de la labor cumplida, el juez puede 
+fijar equitativamente la retribución.
+Si la obra o el servicio se ha contratado por un precio global o por una unidad de medida, ninguna 
+de las partes puede pretender la modificación del precio total o de la unidad de medida, respecti-
+vamente, con fundamento en que la obra, el servicio o la unidad exige menos o más trabajo o que 
+su costo es menor o mayor al previsto.
+Obligaciones de las partes
+Laspartes en estos contratos son por un lado, el contratista en el contrato de obra y el prestador
+en el contrato de servicios; y por el otro, el comitente, que es quien encarga la obra o servicio. 
+Veremos cuáles son sus obligaciones.
+Obligaciones del contratista y del prestador
+El contratista o prestador de servicios está obligado a:
+a) ejecutar el contrato conforme a las previsiones contractuales y a los conocimientos razona-
+blemente requeridos al tiempo de su realización por el arte, la ciencia y la técnica correspon-
+dientes a la actividad desarrollada;
+b) informar al comitente sobre los aspectos esenciales del cumplimiento de la obligación 
+comprometida;
+c) proveer los materiales adecuados que son necesarios para la ejecución de la obra o del ser-
+vicio, excepto que algo distinto se haya pactado o resulte de los usos;
+
+===== PAGINA 5 =====
+173
+12CAPÍTULO
+12d) usar diligentemente los materiales provistos por el comitente e informarle inmediatamente en caso de que esos materiales sean impropios o tengan vicios que el contratista o prestador debiese conocer;e) ejecutar la obra o el servicio en el tiempo convenido o, en su defecto, en el que razonablemente corresponda según su índole.Obligaciones del comitenteEl comitente está obligado a:a) pagar la retribución;b) proporcionar al contratista o al prestador la colaboración necesaria, conforme a las caracte-rísticas de la obra o del servicio;c) recibir la obra si fue ejecutada conforme a lo dispuesto en el artículo 1256.Queremos agregar que el comitente, que es quien contrata la obra o servicio, puede desistir del contrato por su sola voluntad, aunque la ejecución haya comenzado; pero en ese caso debe indem-
+nizar al prestador todos los gastos y trabajos realizados y la utilidad que hubiera podido obtener. 
+Disposiciones especiales que se aplican al contrato de obra
+Forma de contratación
+La obra puede ser contratada de diferentes formas: por ajuste alzado, también denominado “retri-
+bución global” , por unidad de medida, por coste y costas o por cualquier otro sistema convenido 
+por las partes. 
+En el sistema por “ajuste alzado” o “retribución global” la empresa cotiza un precio global por 
+la ejecución de la obra, y la misma será entregada por dicho precio.
+En el sistema denominado por “unidad” se contrata fijando un precio por cada unidad lo que 
+debe estar determinado en el contrato. Se deben especificar en forma aproximada las cantidades 
+de unidades a realizar, a los fines de saber el monto de la inversión a efectuar.
+En el sistema por “coste y costas” el contratista rinde 
+al comitente la suma de gastos erogados mediante 
+liquidaciones acompañadas por los correspondientes 
+comprobantes de gastos. Dichas sumas no incluyen la 
+retribución por el trabajo.
+La contratación puede hacerse con o sin provisión de ma-
+teriales por el comitente. Si se trata de inmuebles, la obra 
+puede realizarse en terreno del comitente o de un tercero. 
+Si nada se convino ni surge de los usos, se presume, excepto 
+prueba en contrario, que la obra fue contratada por ajuste 
+alzado y que es el contratista quien provee los materiales.
+Si la obra se contrata por el sistema de ejecución a coste 
+y costas, la retribución se determina sobre el valor de los 
+materiales, de la mano de obra y de otros gastos directos 
+o indirectos. Por Bosco
+Relaciones jurídicas excluidas de la regulación comercial
+12
+174
+Variaciones del proyecto convenido: 
+Cualquiera sea el sistema de contratación, el contratista no puede variar el proyecto ya aceptado 
+sin autorización escrita del comitente, excepto que las modificaciones sean necesarias para ejecutar 
+la obra conforme a las reglas del arte y no hubiesen podido ser previstas al momento de la contra-
+tación; la necesidad de tales modificaciones debe ser comunicada inmediatamente al comitente 
+con indicación de su costo estimado.
+Si las variaciones implican un aumento superior a la quinta parte del precio pactado, el comitente 
+puede extinguirlo comunicando su decisión dentro del plazo de diez días de haber conocido la 
+necesidad de la modificación y su costo estimado.
+El comitente puede introducir variantes al proyecto siempre que no impliquen cambiar sustancial-
+mente la naturaleza de la obra.
+Si la obra fue pactada por pieza o medida sin designación del número de piezas o de la medida total, 
+el contrato puede ser extinguido por cualquiera de los contratantes, cuando sean concluidas las 
+partes designadas como límite mínimo, debiéndose las prestaciones correspondientes a la parte 
+concluida.
+Si se ha designado el número de piezas o la medida total, el contratista está obligado a entregar la 
+obra concluida y el comitente a pagar la retribución que resulte del total de las unidades pactadas.
+Extinción del contrato de obra
+Se extingue el contrato de obra:
+Por imposibilidad de ejecución de la prestación sin culpa. Si la ejecución de una obra o su 
+continuación se hace imposible por causa no imputable a ninguna de las partes, el contrato 
+se extingue. El contratista tiene derecho a obtener una compensación equitativa por la tarea 
+efectuada.
+Destrucción o deterioro de la obra por caso fortuito antes de la entrega. La destrucción o 
+el deterioro de una parte importante de la obra por caso fortuito antes de haber sido recibida 
+autoriza a cualquiera de las partes a dar por extinguido el contrato, con los siguientes efectos:
+• si el contratista provee los materiales y la obra se realiza en inmueble del comitente, el con-
+tratista tiene derecho a su valor y a una compensación equitativa por la tarea efectuada;
+• si la causa de la destrucción o del deterioro importante es la mala calidad o inadecuación 
+de los materiales, no se debe la remuneración pactada aunque el contratista haya advertido 
+oportunamente esa circunstancia al comitente;
+• si el comitente está en mora en la recepción al momento de la destrucción o del deterioro de 
+parte importante de la obra, debe la remuneración pactada.
+En todo momento, y siempre que no perjudique el desarrollo de los trabajos, el comitente de una 
+obra tiene derecho a verificar a su costa el estado de avance, la calidad de los materiales utilizados 
+y los trabajos efectuados.
+Normas especiales que se aplican al contrato de servicios
+En este caso y como la prestación del servicio se refiere a una obligación de hacer, el objeto de 
+la misma es la prestación de un servicio o la realización de un hecho, en el tiempo, lugar y modo 
+acordados por las partes.
+
+===== PAGINA 6 =====
+175
+12CAPÍTULO
+12Prestación de un servicio Según el artículo 774 del CCyC, la prestación de un servicio puede consistir:a) en realizar cierta actividad, con la diligencia apropiada, independientemente de su éxito. Las cláusulas que comprometen a los buenos oficios, o a aplicar los mejores esfuerzos están comprendidas en este inciso;b) en procurar al acreedor cierto resultado concreto, con independencia de su eficacia;c) en procurar al acreedor el resultado eficaz prometido. La cláusula llave en mano o producto en mano está comprendida en este inciso.d) Si el resultado de la actividad del deudor consiste en una cosa, para su entrega se aplican las reglas de las obligaciones de dar cosas ciertas para constituir derechos reales.Realización de un hechoEl obligado a realizar un hecho debe cumplirlo en tiempo y modo acordes con la intención de las partes o con la índole de la obligación.Si lo hace de otra manera, la prestación se tiene por incumplida, y el acreedor puede exigir la 
+destrucción de lo mal hecho, siempre que tal exigencia no sea abusiva.
+Incorporación de terceros.
+La prestación puede ser ejecutada por persona distinta del deudor, a no ser que de la conven-
+ción, de la naturaleza de la obligación o de las circunstancias resulte que éste fue elegido por 
+sus cualidades para realizarla personalmente (intuitu personae). Esta elección se presume en los 
+contratos que suponen una confianza especial.
+Ejecución forzada.
+El incumplimiento imputable de la prestación le da derecho al acreedor a:
+a) exigir el cumplimiento específico;
+b) hacerlo cumplir por terceros a costa del deudor;
+c) reclamar los daños y perjuicios.
+Por OrtizPozo
+Relaciones jurídicas excluidas de la regulación comercial
+12
+176
+3  CONTRATOS SOBRE INMUEBLES
+Existen contratos regulados en el Código Civil y Comercial que recaen sobre los inmuebles. 
+Trataremos a continuación el contrato de compraventa y el contrato de locación.
+La compraventa
+Concepto
+El artículo 1123 establece: “Hay compraventa si una de las partes se obliga a transferir la propiedad 
+de una cosa y la otra a pagar un precio en dinero” .
+Las normas referidas a la compraventa se aplican, supletoriamente, a los contratos por los cuales 
+una parte se obliga a:
+a) transferir a la otra derechos reales de condominio, propiedad horizontal, superficie, usufructo 
+o uso, o a constituir los derechos reales de condominio, superficie, usufructo, uso, habitación, 
+conjuntos inmobiliarios o servidumbre, y dicha parte, a pagar un precio en dinero; 
+b) transferir la titularidad de títulos valores por un precio en dinero.
+Diferencia entre la compraventa y el contrato de obra
+Cuando una de las partes se compromete a entregar cosas por un precio, aunque éstas hayan de 
+ser manufacturadas o producidas, se aplican las reglas de la compraventa, a menos que de las 
+circunstancias resulte que la principal de las obligaciones consiste en suministrar mano de obra o 
+prestar otros servicios, tal como vimos al estudiar el contrato de obra.
+Si la parte que encarga la manufactura o producción de las cosas asume la obligación de proporcio-
+nar una porción substancial de los materiales necesarios, se aplican las reglas del contrato de obra.
+Diferencia entre la compraventa y la permuta
+Si el precio consiste parte en dinero y parte en otra cosa, el contrato es de permuta si es mayor el 
+valor de la cosa y de compraventa en los demás casos.
+Naturaleza del contrato
+El contrato no debe ser juzgado como de compraventa, aunque las partes así lo estipulen, si para 
+ser tal le falta algún requisito esencial.
+Elementos de contrato
+Son elementos del contrato la cosa vendida y el precio.
+La cosa vendida: 
+Nadie está obligado a vender, excepto que se encuentre sometido a la necesidad jurídica de 
+hacerlo. Pueden venderse todas las cosas que pueden ser objeto de los contratos.
+El precio:
+El precio debe ser determinado ya sea por las partes mismas cuando lo fijan en una suma que 
+el comprador debe pagar, o cuando se deja su indicación al arbitrio de un tercero designado, o 
+cuando lo sea con referencia a otra cosa cierta. 
+
+===== PAGINA 7 =====
+177
+12CAPÍTULO
+12En cualquier otro caso, se entiende que hay precio válido si las partes previeron el procedimiento para determinarlo.Obligaciones de las partesSon obligaciones del vendedora) El vendedor debe transferir al comprador la propiedad de la cosa vendida. También está obligado a poner a disposición del comprador los instrumentos requeridos por los usos o las particula-ridades de la venta, y a prestar toda cooperación que le sea exigible para que la transferencia dominial se concrete.b) Tiene a su cargo los gastos de entrega de la cosa vendida. En la compraventa de inmuebles tam-bién están a su cargo los del estudio del título y sus antecedentes y, en su caso, los de mensura y los tributos que graven la venta.c) El vendedor debe entregar el inmueble inmediatamente de la escrituración, excepto convención en contrario.
+d) La cosa debe entregarse con sus accesorios, libre de toda relación de poder y de oposición de 
+tercero.
+Son obligaciones del comprador
+a) Pagar el precio en el lugar y tiempo convenidos. Si nada se pacta, se entiende que la venta es 
+de contado;
+b) Recibir la cosa y los documentos vinculados con el contrato. Esta obligación de recibir consiste en 
+realizar todos los actos que razonablemente cabe esperar del comprador para que el vendedor 
+pueda efectuar la entrega, y hacerse cargo de la cosa;
+c) Pagar los gastos de recibo, incluidos los de testimonio de la escritura pública y los demás pos-
+teriores a la venta.
+En el caso de compraventa de cosas muebles
+Si las partes no han estipulado un precio referido a la cosa vendida, ni expresa ni tácitamente, ni 
+se ha establecido un medio para determinarlo, se considera, excepto indicación en contrario, que 
+las partes han hecho referencia al precio generalmente cobrado en el momento de la celebración 
+del contrato para tales mercaderías, vendidas en circunstancias semejantes, en el tráfico mercantil 
+de que se trate.
+El vendedor debe entregar al comprador una factura que describa la cosa vendida, su precio, o la 
+parte de éste que ha sido pagada y los demás términos de la venta. Si la factura no indica plazo 
+para el pago del precio se presume que la venta es de contado. La factura no observada dentro de 
+los diez días de recibida se presume aceptada en todo su contenido.
+En el caso de compraventa de inmuebles 
+El vendedor tiene a su cargo el pago de los gastos previos a la escrituración. Esto es: obtención 
+de certificados en el Registro de la Propiedad Inmueble (dominio, inhibición de los vendedores, 
+catastro del inmueble); los certificados que acrediten el estado sobre las deudas del inmueble a 
+las reparticiones públicas, estudio de títulos, etcétera.
+El comprador tiene a su cargo los gastos que demande la escribanía para la escrituración.
+Relaciones jurídicas excluidas de la regulación comercial
+12
+178
+Locación
+Concepto
+Establece el Código Civil y Comercial en el artículo 1187:
+Hay contrato de locación si una parte se obliga a otorgar a otra el uso y goce temporario de una 
+cosa, a cambio del pago de un precio en dinero.
+Si se trata de la locación de cosa inmueble o mueble registrable, de una universalidad que incluya 
+a alguna de ellas, o de parte material de un inmueble, el contrato debe hacerse por escrito.
+Esta regla se aplica también a sus prórrogas y modificaciones.
+El Código Civil y Comercial de la Nación establece una serie de modificaciones a la legislación que 
+estuvo vigente hasta su sanción, sobre los alquileres de inmuebles. La nueva norma deroga la ley 
+23.091 que regía desde 1984 todo el tema de locaciones urbanas, pero muchos de sus artículos son 
+receptados por el nuevo ordenamiento. 
+Partes del contrato
+Son partes del contrato:
+El locador: que es quien entrega el uso y goce temporario de la cosa.
+El locatario: que es quien paga el precio en dinero, que a los efectos de la locación se denomina, 
+alquiler, arrendamiento o canon locativo.
+Objeto 
+Toda cosa presente o futura, mueble o inmueble, cuya tenencia esté en el comercio, puede ser 
+objeto del contrato de locación, si es determinable, aunque sea sólo en su especie. 
+El locatario debe dar a la cosa locada el destino acordado en el contrato y, si no está previsto en el 
+contrato, puede darle el destino que tenía al momento de locarse, el que se da a las cosas análogas 
+en el lugar donde la cosa se encuentra o el que corresponde a su naturaleza.
+Precio
+La prestación dineraria a cargo del locatario se integra con el precio de la locación y toda otra 
+prestación de pago periódico asumida convencionalmente por el locatario. Como dijimos, dicha 
+prestación recibe el nombre de alquiler, arrendamiento o canon locativo.
+A falta de pacto entre las partes, el pago debe ser hecho por anticipado: si la cosa es mueble, de 
+contado; y si es inmueble, por período mensual.
+Tiempo de la locación
+El Código establece tiempos máximos para la locación, fijando que no puede superar los veinte 
+años para el destino habitacional y cincuenta años para los otros destinos.
+El plazo mínimo de la locación de inmueble, es de dos años cualquiera sea su destino. Si el contrato 
+carece de plazo expreso y determinado mayor, se considera celebrado por el plazo mínimo legal 
+de dos años.
+
+===== PAGINA 8 =====
+179
+12CAPÍTULO
+12Excepciones al plazo mínimo legal No se aplica el plazo mínimo legal a los contra-tos de locación de inmuebles o parte de ellos destinados a:a) sede de embajada, consulado u organismo internacional, y el destinado a habitación de su personal extranjero diplomático o consular;b) habitación con muebles que se arrienden con fines de turismo, descanso o similares. Si el plazo del contrato supera los tres me-ses, se presume que no fue hecho con esos fines;c) guarda de cosas;
+d) exposición u oferta de cosas o servicios en 
+un predio ferial.
+Tampoco se aplica el plazo mínimo legal a los contratos que tengan por objeto el cumplimiento 
+de una finalidad determinada expresada en el contrato y que debe normalmente cumplirse en el 
+plazo menor pactado.
+Si el destino del inmueble es habitacional no puede pedirse al locatario el pago anticipado mayor 
+a un mes de alquiler; asimismo solo se podrá pedir como garantía el depósito de un mes por cada 
+año de contrato pactado y no podrá exigirse el pago del valor llave (artículo 1196).
+Obligaciones de las partes
+Obligaciones del locador
+a) Entregar la cosa. El locador debe entregar la cosa de acuerdo a lo acordado. 
+b) Conservar la cosa con aptitud para el uso convenido. El locador debe conservar la cosa locada en 
+estado de servir al uso y goce convenido y efectuar a su cargo la reparación que exija el deterioro 
+originado en su calidad o defecto, en su propia culpa, o en la de sus dependientes o en hechos 
+de terceros o caso fortuito.
+c) Pagar las mejoras necesarias hechas por el locatario a la cosa locada, aunque no lo haya con-
+venido, si el contrato se resuelve sin culpa del locatario, excepto que sea por destrucción de la 
+cosa.
+d) Mantener al locatario en el uso y goce pacífico de la cosa;
+Si por caso fortuito o fuerza mayor, el locatario se ve impedido de usar o gozar de la cosa, o ésta no 
+puede servir para el objeto de la convención, puede pedir la rescisión del contrato, o la cesación 
+del pago del precio por el tiempo que no pueda usar o gozar de la cosa. Si el caso fortuito no afecta 
+a la cosa misma, sus obligaciones continúan como antes.
+La pérdida de luminosidad del inmueble urbano por construcciones en las fincas vecinas, no au-
+toriza al locatario a solicitar la reducción del precio ni a resolver el contrato, excepto que medie 
+dolo del locador.
+Por Greg Hargreaves
+Relaciones jurídicas excluidas de la regulación comercial
+12
+180
+Obligaciones del locatario
+a) Usar y gozar de la cosa conforme el destino fijado en el contrato. No puede variarlo aunque ello 
+no cause perjuicio al locador.
+b) Conservar la cosa en buen estado. El locatario debe mantener la cosa y conservarla en el estado 
+en que la recibió. No cumple con esta obligación si la abandona sin dejar quien haga sus veces.
+c) Pagar el canon convenido, en la forma y tiempo pactado en el contrato;
+d) Pagar cargas y contribuciones por la actividad. El locatario tiene a su cargo el pago de las cargas 
+y contribuciones que se originen en el destino que dé a la cosa locada.
+e) Restituir la cosa, al concluir el contrato, en el estado en que la recibió, excepto los deterioros 
+provenientes del mero transcurso del tiempo y el uso regular.
+Extinción de la locación 
+Finaliza el contrato de locación:
+a) por el cumplimiento del plazo convenido, 
+b) por la resolución anticipada.
+Resolución imputable al locatario 
+El locador puede resolver el contrato:
+a) por cambio de destino o uso irregular de la cosa locada;
+b) por falta de conservación de la cosa locada, o su abandono sin dejar quien haga sus veces;
+c) por falta de pago de la prestación dineraria convenida, durante dos períodos consecutivos.
+Resolución imputable al locador
+El locatario puede resolver el contrato si el locador incumple:
+a) la obligación de conservar la cosa con aptitud para el uso y goce convenido;
+b) la garantía de evicción o la de vicios redhibitorios.
+La responsabilidad por evicción asegura la existencia y la legitimidad del derecho transmitido 
+y se extiende a:
+a) toda turbación de derecho, total o parcial, que recae sobre el bien,
+b) los reclamos de terceros sobre las cosas,
+c) las turbaciones de hecho causadas por el transmitente.
+Los vicios redhibitorios son los defectos ocultos de las cosas. Son defectos que hacen a las cosas 
+impropias para su destino por razones estructurales o funcionales que disminuyen su utilidad, 
+a tal extremo que de haberlos conocido el adquirente no lo hubiera adquirido, no hubiere con-
+tratado o su contraprestación hubiese sido significativamente menor.
+En conclusión, el locatario puede resolver el contrato de locación si el locador no le garantiza el 
+pleno ejercicio de su derecho y el uso y goce de la cosa en las condiciones pactadas.
+
+===== PAGINA 9 =====
+181
+12CAPÍTULO
+12Efectos de la extinciónLa extinción del contrato de locación trae aparejadas conse-cuencias jurídicas.-Si el destino es habitacional, previamente a la demanda de desalojo por falta de pago de alquileres, el locador debe intimar fehacientemente al locatario el pago de la cantidad debida, otorgando para ello un plazo que nunca debe ser inferior a diez días corridos contados a partir de la recepción de la intimación, consignando el lugar de pago.Al extinguirse la locación debe restituirse la tenencia de la cosa locada.El plazo de ejecución de la sentencia de desalojo no puede ser menor a diez días.Las obligaciones del fiador cesan automáticamente al 
+vencimiento del plazo de la locación, excepto la que derive 
+de la no restitución en tiempo del inmueble locado.
+Novedades
+El Código Civil y Comercial de la Nación ha incorporado algunas novedades en materia de locación 
+de inmuebles, algunas de las más destacadas las mencionamos a continuación: 
+Una de las normas incorporadas por el Código Civil y Comercial, determina que si el locador 
+es una persona jurídica de derecho público, el contrato se rige en lo pertinente por las normas 
+administrativas, y en subsidio por las del Código Civil y Comercial en materia de locación. Inclu-
+ye tanto a las personas de derecho público estatales (Estado Nacional, Provincial y Municipal), 
+como no estatales (Colegios Profesionales, Institutos de Previsión Social para Profesionales, 
+etc., que tengan por ley ese carácter). Cuando el Estado actúa como sujeto de derecho privado 
+celebrando contratos de locación con particulares, y asumiendo el rol de locatario, queda sujeto 
+a las disposiciones del Código Civil y Comercial.
+Transmisión por causa de muerte. Enajenación de la cosa locada. La muerte o discapacidad, 
+excepto pacto en contrario entre las partes, no son causal de extinción del contrato, es decir, la 
+locación se transmite a los herederos del locador o del locatario por causa de muerte; asimismo 
+la locación subsiste por el tiempo pactado en el contrato aunque el inmueble sea enajenado 
+(artículo 1189).-
+Continuador de la locación. Si la cosa locada es inmueble, o parte material de un inmueble, des-
+tinado a la habitación, en caso de abandono o fallecimiento del locatario, la locación puede ser 
+continuada en las mismas condiciones pactadas, y hasta el vencimiento del plazo contractual, 
+por quien lo habite y acredite haber recibido del locatario ostensible trato familiar durante el año 
+previo al abandono o fallecimiento. El derecho del continuador de la locación prevalece sobre 
+el heredero del locatario (artículo1190).
+Habitación de personas incapaces o con capacidad restringida. El nuevo Código incorpora una 
+protección especial para las personas con discapacidades ya que es nula toda cláusula que impida 
+el ingreso, o excluya del inmueble alquilado, cualquiera sea su destino, a una persona incapaz 
+o con capacidad restringida que se encuentre bajo la guarda, asistencia o representación del 
+locatario o sublocatario, aunque este no habite el inmueble (artículo 1195). 
+Por Lido Contemori
+
+
+===== PAGINA 10 =====
+195
+14CAPÍTULO
+14Del cliente: Emitir los cheques con la correspondiente provisión de fondos, a excepción de que esté autorizado a librar cheques sin provisión de fondos –cuenta corriente autorizada al giro en descubierto–, abonar los servicios de mantenimiento de cuenta, etcétera. 2   TÍTULOS VALORESIntroducciónComo lo expresamos anteriormente, la velocidad del tráfico mercantil dio lugar al surgimiento de títulos o instrumentos que hicieron y hacen posible concretar operaciones comerciales y de cam-bio con rapidez, certeza y seguridad jurídica, propendiendo a la circulación de la riqueza. A dichos títulos se los conoce como títulos valores.El nuevo Código Civil y Comercial, los define de la siguiente forma: “Los títulos valores incorporan una obligación incondicionada e irrevocable de una prestación y otorgan a cada titular un derecho autónomo” . 
+No son bienes ni cosas muebles registrables.
+La regulación en general de los títulos valores se recepta por primera vez en nuestra legislación con 
+la sanción del nuevo Código Civil y Comercial, aunque continúan vigentes las regulaciones de los 
+títulos en particular como los de letra de cambio y pagaré, cheque, debentures y otros, cada uno 
+de ellos en una ley especial que los regula detalladamente.
+Se establecen reglas esenciales aplicables a todos los títulos valores:
+Laautonomía del derecho para titulares de buena fe;
+Latitularidad, quien adquiere un título valor a título oneroso sin culpa grave y conforme la ley 
+de circulación, no está obligado a desprenderse del mismo;
+Lalibertad de creación, estableciendo la libre elección y creación por parte del emisor del tipo 
+de título que elija, su denominación y condiciones.-
+Clases de títulos valores
+El Código Civil y Comercial regula dos clases de títulos valores: cartulares y no cartulares.
+Títulos valores cartulares:
+Están apoyados materialmente en papel.
+Son sus caracteres:
+Necesidad: se requiere tener material-
+mente el documento para ejercitar el 
+derecho que de él emana.
+Literalidad: el tenor literal del do-
+cumento determina el alcance y las 
+modalidades de los derechos y obliga-
+ciones consignadas en él, o en su hoja 
+de prolongación. Por Todd Davidson
+(OFU«GLWR\ODˋQDQFLDFLµQDERUGDMHMXU¯GLFR
+14
+196
+Formalidad: debe contener los requisitos exigidos por la ley si los mismos reviste carácter esen-
+cial, ya que de lo contrario no produce efecto si no contiene esas enunciaciones. 
+Clasificación
+Según la forma de transmisión los títulos de crédito se clasifican en:
+Al portador: La transmisión se perfecciona con la mera entrega del título;
+A la orden: El título valor a la orden es el creado a favor de persona determinada. Sin necesidad 
+de indicación especial, el título valor a la orden se transfiere mediante endoso.
+Nominativos: Los que, a su vez, pueden ser endosables o no endosables.
+Nominativos endosables: Estos títulos se transmiten por vía de endoso. La persona que figura 
+como beneficiaria del título –el endosante– realiza el endoso –transmisión– a otra que es el 
+endosatario.
+Nominativos no endosables: Solo pueden transmitirse mediante la cesión de derechos.
+Títulos valores no cartulares
+En este caso la prestación no se incorpora a un documento, sino que todo lo que se relacione debe 
+efectuarse: “...mediante asientos en registros especiales que debe llevar el emisor o, en nombre de 
+éste, una caja de valores, una entidad financiera autorizada o un escribano de registro, momento 
+a partir del cual la afectación produce efectos frente a terceros. ” (Artículo 1850).
+Analizaremos a continuación algunos títulos en particular.
+Cheque
+Concepto
+El Decreto 4776/63, en su artículo 1°, párrafo 1°, definía al cheque diciendo: “El cheque es una orden 
+de pago pura y simple librada contra un banco, en el cual el librador tiene fondos depositados a su 
+orden en cuenta corriente bancaria o autorización expresa para girar en descubierto” . Ese decreto 
+fue derogado por la Ley 24452 que rige, en la actualidad, la regulación sobre el cheque y mantiene 
+su vigencia no obstante la sanción del Código Civil y Comercial. 
+Es indudable la importancia del cheque en el intercambio económico, ya que es el medio de pago 
+por excelencia en reemplazo del dinero.
+Es presupuesto del cheque la existencia de una cuenta corriente bancaria.
+Sujetos
+Los sujetos intervinientes son:
+Librador: Titular de la cuenta corriente bancaria;
+Girado: Banco contra el cual se libra el cheque;
+Beneficiario: Persona a cuya orden está librado el cheque, si es nominativo, aunque puede ser 
+también al portador.
+Endosante y endosatario: En el caso de que el cheque se transmita, el primero es quien trans-
+mite el cheque y, el endosatario, el que lo recibe;
+Avalista: Puede existir tanto por el librador como por el endosante.
+
+===== PAGINA 11 =====
+197
+14CAPÍTULO
+14Clasesa) Cheque común:Es un instrumento de pago.b) Cheque de pago diferido: Es un instrumento de crédito.a) Cheque comúnRequisitos formales:Establece el artículo 2 de la Ley 24.452:El cheque común debe contener:1. La denominación “cheque” inserta en su texto, en el idioma empleado para su redacción;2. Un número de orden impreso en el cuerpo del cheque;
+3. La indicación del lugar y de la fecha de creación;
+4. El nombre de la entidad financiera girada y el domi-
+cilio de pago;
+5. La orden pura y simple de pagar una suma determinada de dinero, expresada en letras y números, 
+especificando la clase de moneda. Cuando la cantidad escrita en letras difiriese de la expresa en 
+números, se estará por la primera;
+6. La firma del librador. Sólo se podrán utilizar sistemas electrónicos o de reproducción cuando 
+expresamente lo autorice el Banco Central de la República Argentina. El título que al ser pre-
+sentado al cobro careciere de algunas de las enunciaciones especificadas precedentemente no 
+valdrá como cheque, salvo que se hubiese omitido el lugar de creación en cuyo caso se presumirá 
+como tal el del domicilio del librador.
+Modos de transmisión:
+%".2")-,/1!,/ˋ*"!&+1")0&*-)""+1/"$ǽ
+%".2"+,*&+1&3,ˋ-,/"+!,0,ǽ
+%".2"+,*&+1&3, ,+ )ç202)+,),/!"+ˋ-,/ "0&Ń+!" /ć!&1,0ǽ
+Pago del cheque:
+Si el librador tiene fondos suficientes el banco girado debe pagar.
+Presentación al cobro del cheque común:
+Presentación en ventanilla del banco girado.
+Depositar el cheque en la cuenta del beneficiario en su banco. Este lo presenta al Banco girado 
+para su pago. Las operaciones entre los bancos se realizan a través de las denominadas cámaras 
+compensadoras.
+Cheque cruzado:
+Se lo identifica con dos barras paralelas en el anverso. No puede ser cobrado en ventanilla, sino 
+solo por medio de un banco, mediante depósito en una cuenta bancaria.
+Por William James
+(OFU«GLWR\ODˋQDQFLDFLµQDERUGDMHMXU¯GLFR
+14
+198
+Forma de Vencimiento:
+Es siempre pagadero a la vista. La única fecha que tienen estos cheques es la de su creación.
+Plazo para la presentación:
+Librado en el país: 30 días desde su fecha de creación.
+Librado en el extranjero y pagadero en la Argentina: 60 días desde su fecha de creación.
+Rechazo del cheque:
+Son causas del rechazo del cheque:
+Falta de fondos;
+Falta de requisitos esenciales;
+Alteraciones; 
+Orden de no pagar; 
+Irregularidad en la cadena de endosos;
+Firma visiblemente falsa.
+El portador debe dar aviso a su endosante, al librador y a sus avalistas, dentro de los dos días há-
+biles siguientes del rechazo.
+La constancia del rechazo debe ser puesta por el banco girado y deja expedita la vía ejecutiva.
+Prescripción:
+En el cheque común, el plazo de prescripción de las acciones cambiarias es de un año, contado este 
+desde el vencimiento del plazo de treinta días para presentarlo al cobro.
+b) Cheque de pago diferido
+El artículo 54 de la Ley 24.452 nos define y brinda los caracteres de este título cambiario:
+El cheque de pago diferido es una orden de pago librada a días vista, a contar desde su presen-
+tación para registro en una entidad autorizada, contra la misma u otra en la cual el librador a la 
+fecha de vencimiento debe tener fondos suficientes depositados a su orden en cuenta corriente o 
+autorización para girar en descubierto, dentro de los límites de registro que autorice el girado. Sin 
+perjuicio de las responsabilidades en que incurra por el derecho común, bajo ninguna circunstancia 
+el girado será responsable si el cheque no es pagado a su vencimiento. Ni el registro del cheque, ni 
+la determinación de límites de registro generan responsabilidad.
+El girado puede avalar el cheque de pago diferido.
+El cheque de pago diferido deberá contener las siguientes enunciaciones esenciales en formulario 
+similar, aunque distinguible, del cheque común:
+1. La denominación “cheque de pago diferido” claramente inserta en el texto del documento. 
+2. El número de orden impreso en el cuerpo del cheque.
+3. La indicación del lugar y fecha de su creación.
+
+===== PAGINA 12 =====
+199
+14CAPÍTULO
+14
+Por W. Bressler
+4. El plazo, no menor de treinta (30) días y no 
+mayor de trescientos sesenta (360) días, en el 
+que será pagado con posterioridad a su pre-
+sentación a registro a una entidad autorizada, 
+que seguirá a la expresión Impresa: “Páguese 
+a los... días de su presentación a una entidad 
+autorizada” .
+5. El nombre del girado y el domicilio de pago.
+6. La persona en cuyo favor se libra, o al portador.
+7. La suma determinada de dinero, expresada en 
+números y en letras, que se ordena pagar por el 
+inciso 4 del presente artículo.
+8. El nombre del librador, domicilio, identificación 
+tributaria o laboral o de identidad, según lo 
+reglamente el Banco Central de la República 
+Argentina.
+9. La firma del librador. Sólo se podrán utilizar 
+sistemas electrónicos o de reproducción cuando 
+expresamente lo autorice el Banco Central de la República Argentina.
+Señalamos las diferencias con el cheque común:
+Formas de vencimiento:
+En el cheque común es a la vista.
+En el cheque de pago diferido debe ser a una fecha determinada, ya sea:
+•A un día fijo.
+•A determinado tiempo de la fecha.
+•La fecha de pago no puede exceder de 360 días desde la fecha de su creación.
+Registro del cheque de pago diferido:
+El beneficiario o portador de un cheque de pago diferido, puede presentarlo al banco girado, a los 
+fines de que este verifique si el cheque cumple con todos los requisitos formales; en caso de ser así, 
+lo registra y lo devuelve a quien lo presentó. 
+El registro no garantiza el pago, ni que el cheque tenga fondos, sino que sirve para verificar que el 
+cheque no tenga defectos de forma.
+Prescripción:
+Las acciones cambiarias, originadas en el rechazo del cheque de pago diferido, prescriben al año, 
+computadas desde la fecha del rechazo por el banco girado.
+(OFU«GLWR\ODˋQDQFLDFLµQDERUGDMHMXU¯GLFR
+14
+200
+Letra de cambio
+Concepto
+Es un título de crédito a la orden, abstracto, formal y completo, que contiene una promesa incondi-
+cionada de hacer pagar, o en su defecto, de pagar una suma determinada de dinero a su portador 
+legitimado, vinculando solidariamente a todos los firmantes.23 Este título de crédito no es muy 
+usado en la actualidad. Se encuentra regulado en el Decreto ley 5965/63.
+Sujetos
+Los sujetos que intervienen en una letra de cambio son:
+Librador: Es quien emite la letra de cambio y la entrega al beneficiario;
+Tomador o beneficiario: Es quien la recibe y la presenta al girado;
+Girado: Es ante quien se presenta la letra de cambio para que la pague, si acepta se lo denomina 
+“girado aceptante”;
+También pueden intervenir, aunque no necesariamente:
+Endosante: Es quien transfiere la letra;
+Endosatario: Quien recibe la letra de cambio por medio del endoso;
+Avalista: Quienes las avalan, garantizando su pago.
+Requisitos
+Son los mencionados en el artículo 1 del Decreto 5965/63:
+La letra de cambio debe contener:
+1. La denominación “letra de cambio” inserta en el texto del título y expresada en el idioma en el cual ha 
+sido redactado, o, en su defecto, la cláusula “a la orden” .
+2. La promesa incondicionada de pagar una suma determinada de dinero.
+3. El nombre del que debe hacer el pago (girado).
+4. El plazo del pago.
+5. La indicación del lugar del pago.
+6. El nombre de aquél al cual, o a cuya orden, debe efectuarse el pago.
+7. La indicación del lugar y fecha en que la letra ha sido creada.
+8. La firma del que crea la letra (librador). 
+Establece el artículo 2 que:
+El título al cual le falte alguno de los requisitos enumerados en el artículo precedente no es letra 
+de cambio, salvo los casos que se determinan a continuación.
+- La letra de cambio en la que no se indique plazo para el pago se considera pagable a la vista.
+- A falta de especial indicación, el lugar designado al lado del nombre del girado se considera 
+lugar del pago y, también, domicilio del girado.
+23 Gómez, Leo, Manual de Derecho cambiario, Ed. Depalma, 1990.
+
+===== PAGINA 13 =====
+201
+14CAPÍTULO
+14- La letra de cambio en la que no se indica el lugar de su creación se considera suscripta en el lugar mencionado al lado del nombre del librador.- Si en la letra de cambio se hubiese indicado más de un lugar para el pago, se entiende que el portador puede presentarla en cualquiera de ellos para requerir la aceptación y el pago.VencimientoEl artículo 35 del Decreto ley 5965/63, establece que la letra de cambio solo puede librarse válidamente:a) A la vista.b) A tantos días de la vista.c) A día fijo.d) A tantos días de la fecha.Las letras de cambio giradas a otros vencimientos distintos de los indicados o a vencimientos 
+sucesivos son nulas.
+Acciones por falta de pago
+Acción directa: Contra el girado aceptante y, si los hubiera, sus avalistas; prescribe a los tres 
+años, desde la fecha en que se debía cumplir el pago.
+Acción de regreso: Se ejerce contra el librador, contra los endosantes y sus avalistas, si los hu-
+biera, prescribe al año, computado desde la fecha en que se debía cumplir el pago.
+Pagarés
+Concepto
+El pagaré es un título de crédito a la orden, 
+abstracto, formal y completo, que contiene una 
+promesa incondicionada de pagar una suma 
+determinada de dinero a su portador legitimado, 
+vinculando solidariamente a todos los firmantes.24
+A diferencia de la letra de cambio, este título de 
+crédito tuvo gran aceptación en nuestro país. Está 
+regulado en el Decreto 5965/63.
+Sujetos intervinientes
+Suscriptor o librador: Es quien libra el pagaré;
+Beneficiario o tomador: Es quien lo recibe.
+También pueden tomar intervención:
+Endosantes y endosatarios: Los primeros lo 
+transmiten y los segundos reciben el pagaré.
+24 Gómez, Leo, Manual de Derecho cambiario, Ed. Depalma, 1990.
+Por Lina Chesak
+(OFU«GLWR\ODˋQDQFLDFLµQDERUGDMHMXU¯GLFR
+14
+202
+Avalistas: Son quienes garantizan por el suscriptor o los endosantes el pago del título.
+Requisitos 
+Establece el artículo 101 del Decreto ley 5965/63:
+El vale o pagaré debe contener:
+1. La cláusula “a la orden” o la denominación del título inserta en el texto del mismo y expresada en el 
+idioma empleado para su redacción;
+2. La promesa pura y simple de pagar una suma determinada;
+3. El plazo de pago;
+4. La indicación del lugar del pago;
+5. El nombre de aquél al cual o a cuya orden debe efectuase el pago;
+6. Indicación del lugar y de la fecha en que el vale o el pagaré han sido firmados;
+7. La firma del que ha creado el título (suscriptor).
+Por su parte el artículo 102 del Decreto establece: 
+El título al cual le falte alguno de los requisitos indicados en el artículo precedente no es válido como 
+pagaré, salvo en los casos determinados a continuación:
+El vale o pagaré en el cual no se ha indicado el plazo para el pago se considera pagable a la vista.
+A falta de indicación especial, el lugar de creación del título se considera lugar de pago y, también, do-
+micilio del suscriptor.
+Vencimiento
+Con relación al vencimiento se aplican las mismas normas de la letra de cambio, entonces, los 
+pagarés solo pueden librarse válidamente:
+A la vista.
+A tantos días de la vista.
+A día fijo.
+A tantos días de la fecha.
+Acciones por falta de pago
+Se aplican las mismas acciones y plazos previstos para la letra de cambio:
+Acción directa: Contra el girado aceptante y, si los hubiera, sus avalistas; prescribe a los tres 
+años, desde la fecha en que se debía cumplir el pago.
+Acción de regreso: Se ejerce contra el librador, contra los endosantes y sus avalistas, si los hu-
+biera, prescribe al año, computado desde la fecha en que se debía cumplir el pago.
+
+===== PAGINA 14 =====
+205
+1    LA NECESIDAD DE PROTECCIÓN DE LOS CONSUMIDORES POR 
+LA ASIMETRÍA DE PODER Y CONOCIMIENTO
+El desarrollo económico y la masificación de la producción y el consumo produjeron el avance de 
+ciertas prácticas en el tráfico comercial que perjudican sustancialmente los derechos y la integridad 
+de las personas que consumen estos productos y/o servicios de carácter masivo, sean alimentos, 
+medicamentos, servicios de luz, gas, agua, teléfono, productos electrodomésticos, etcétera.
+Estas prácticas afectan a la parte más débil de relación comercial, los consumidores indefensos, 
+frente a las grandes empresas que operan en el mercado e imponen las condiciones de operatividad.
+Los consumidores se ven compelidos a aceptar condiciones en los contratos que no pueden discutir 
+de igual a igual con el vendedor o prestador del servicio. Las cláusulas ya vienen impresas en los 
+contratos que se firman: se las llama cláusulas predispuestas que se tratan de verdaderos contratos 
+de adhesión, en donde lo único que se hace es aceptar sin discusión lo que el otro propone.
+Los consumidores: normas nacionales 
+y locales que los protegen 
+CAPÍTULO 15
+15
+Por Caloi
+Los consumidores: normas nacionales y locales que los protegen
+15
+206
+Otras veces, los consumidores celebran contratos con condiciones abusivas o bien resultan perju-
+dicados al adquirir productos defectuosos.
+Lo expuesto nos lleva a concluir que existe una clara diferencia en la relación de poder entre con-
+sumidor y proveedor.
+Pensemos que el consumidor se encuentra, en la mayoría de los casos, compelido a adquirir pro-
+ductos de primera necesidad, como alimentos, vestimenta, servicios como la luz y el gas y no puede 
+discutir precios que, a veces, resultan excesivos y hasta abusivos en el caso de los bienes, o no puede 
+protestar o exigir una pronta restauración, en el caso de los servicios (cuando se corta la luz o el gas).
+Esto denota la asimetría de poder entre proveedores y consumidores, o prestadores de servicios 
+y usuarios, que es aprovechada por los prestadores tomando ventaja del mayor conocimiento 
+que poseen de las reglas del mercado y de la imposibilidad que tiene el consumidor y usuario de 
+modificarlas en forma inmediata.
+También queda demostrado el gran desconocimiento de sus derechos por parte de consumidores 
+y usuarios de servicios, situación que es aprovechada por los proveedores de los mismos.
+2   OBLIGACIONES DE LOS PROVEEDORES
+Normas nacionales y locales de protección de los consumidores
+Con la finalidad de remediar estas situaciones injustas en la reforma constitucional de 1994 se 
+contempló el derecho de los consumidores y usuarios. 
+El artículo 42 de la Constitución Nacional establece:
+Los consumidores y usuarios de bienes y servicios tienen derecho, en la relación de consumo, 
+a la protección de su salud, seguridad e intereses económicos; a una información adecuada 
+y veraz; a la libertad de elección, y a condiciones de trato equitativo y digno. Las autoridades 
+proveerán a la protección de esos derechos, a la educación para el consumo, a la defensa de 
+la competencia contra toda forma de distorsión de los mercados, al control de los monopolios 
+naturales y legales, al de la calidad y eficiencia de los servicios públicos, y a la constitución de 
+asociaciones de consumidores y de usuarios. La legislación establecerá procedimientos eficaces 
+para la prevención y solución de conflictos, y los marcos regulatorios de los servicios públicos de 
+competencia nacional, previendo la necesaria participación de las asociaciones de consumidores 
+y usuarios y de las provincias interesadas, en los organismos de control.
+En cumplimiento del mandato constitucional, se dictaron varias leyes que tratan de revertir la 
+situación, entre ellas la Ley 24.240 de Defensa del Consumidor, la Ley 25.156 deDefensa de la Com-
+petencia y la Ley 20.680 de Abastecimiento.
+Por su parte, el Código Civil y Comercial incluye como novedad la regulación de los contratos de 
+consumo y la relación de consumo.
+Conceptos
+El CCyC define la relación de consumo como el vínculo jurídico entre un proveedor y un consumidor. 
+Se considera consumidor a la persona humana o jurídica que adquiere o utiliza, en forma gratuita u 
+onerosa, bienes o servicios como destinatario final, en beneficio propio o de su grupo familiar o social.
+
+===== PAGINA 15 =====
+207
+15CAPÍTULO
+15Proveedor es toda persona física o jurídica, de naturaleza pública o privada, que desarrolle de manera profesional actividades de producción, creación, construcción, transformación, impor-tación, concesión de marcas, distribución y comercialización de bienes y servicios, destinados a consumidores o usuarios.Se refiere al contrato de consumo diciendo que es el celebrado entre un consumidor o usuario final con una persona humana o jurídica que actúe profesional u ocasionalmente o con una empresa productora de bienes o prestadora de servicios, pública o privada, que tenga por objeto la adqui-sición, uso o goce de los bienes o servicios por parte de los consumidores o usuarios, para su uso privado, familiar o social.Las normas que regulan las relaciones de consumo deben ser aplicadas e interpretadas conforme con el principio de protección del consumidor y el de acceso al consumo sustentable.En caso de duda sobre la interpretación de este Código Civil y Comercial o las leyes especiales, prevalece la más favorable al consumidor.Por su parte el contrato se interpreta en el sentido más favorable para el consumidor y cuando 
+existen dudas sobre los alcances de su obligación, se adopta la que sea menos gravosa.
+Obligaciones de los proveedores
+Los proveedores deben abstenerse de efectuar prácticas abusivas en la contratación y garantizar 
+a los consumidores:
+Trato digno: los proveedores deben garantizar condiciones de atención y trato digno a los consu-
+midores y usuarios. Los proveedores no deben colocar a los consumidores en situaciones vergon-
+zantes, vejatorias o intimidatorias.
+Trato equitativo y no discriminatorio:los proveedores deben garantizar a los consumidores un 
+trato equitativo y no discriminatorio. No pueden establecer diferencias contrarias a la garantía 
+constitucional de igualdad, en especial, la de la nacionalidad de los consumidores. 
+Libertad de contratar: están prohibidas las prácticas que limitan la libertad de contratar y de dejar 
+de contratar del consumidor. 
+Deber de información: el proveedor está obligado a suministrar información al consumidor de 
+forma cierta y detallada, respecto de todo lo relacionado con las características esenciales de los 
+bienes y servicios que provee, las condiciones de su comercialización y toda otra circunstancia 
+relevante para el contrato. 
+La información debe ser siempre gratuita para el consumidor y proporcionada con la claridad ne-
+cesaria que permita su comprensión.
+Publicidad:la oferta dirigida al consumidor obliga a quien la emite durante el tiempo que se rea-
+lice, la cual debe contar con fecha precisa de comienzo y finalización, modalidades, condiciones 
+o limitaciones.
+Está prohibida toda publicidad que:
+Contenga indicaciones falsas o que conduzcan o puedan conducir a error al consumidor.
+Efectúe comparaciones de bienes o servicios que conduzcan a error al consumidor.
+Sea abusiva, discriminatoria o conduzca al consumidor a comportarse de forma perjudicial o 
+peligrosa para su salud o seguridad.
+Los consumidores: normas nacionales y locales que los protegen
+15
+208
+Contratos celebrados fuera de los establecimientos 
+comerciales:son aquellos en que las ofertas o propues-
+tas sobre bienes o servicios, son realizadas en el lugar de 
+trabajo o domicilio del consumidor, en la vía pública, por
+correspondencia, internet, teléfono, etcétera. 
+En el caso el consumidor tiene la posibilidad de revocar 
+su aceptación dentro de un plazo de diez días corridos 
+desde que se celebró el contrato o desde que se le 
+entregó el producto. Si el plazo vence en día inhábil, 
+se prorroga hasta el primer día hábil siguiente. Las 
+cláusulas aceptadas por el consumidor que establezcan 
+la imposibilidad de ejercer el derecho de revocación se 
+tienen por no escritas. 
+Laexcepción al ejercicio del derecho de revocar no se aplica cuando el producto adquirido es 
+confeccionado conforme las especificaciones brindadas por el consumidor o son productos perso-
+nalizados o que por su naturaleza no pueden ser devueltos o pueden deteriorarse con rapidez. Lo 
+mismo sucede si el producto son grabaciones, filmaciones, videos o programas informáticos que 
+han sido decodificadas por el consumidor o si se trata de un producto de prensa diaria o periódica.
+Por su parte, la recepción de los contratos de consumo en el Código no deroga las leyes vigentes 
+sobre protección de los consumidores, de defensa de la competencia y de abastecimiento. Las que 
+veremos a continuación:
+Ley 24.240 de Defensa del Consumidor
+La finalidad de la Ley 24.240 de Defensa del Consumidor es la de proteger al consumidor frente a 
+los daños que pueda sufrir por el consumo de cosas defectuosas, en mal estado, mal fabricadas, 
+elaboradas con productos no permitidos, publicitadas engañosamente, etcétera.
+Posee normas de suma importancia cuyo objeto está determinado en su artículo 1, y, a su vez, nos 
+brinda el concepto de consumidores o usuarios:
+Objeto. La presente ley tiene por objeto la defensa de los consumidores o usuarios. Se consi-
+deran consumidores o usuarios, las personas físicas o jurídicas que contratan a título oneroso 
+para su consumo final o beneficio propio o de su grupo familiar o social: 
+a) La adquisición o locación de cosas muebles;
+b)La prestación de servicios;
+c) La adquisición de inmuebles nuevos destinados a vivienda, incluso los lotes de terreno ad-
+quiridos con el mismo fin, cuando la oferta sea pública y dirigida a persona indeterminada. 
+Agrega el segundo párrafo del artículo 2:
+No tendrán el carácter de consumidores o usuarios, quienes adquieran, almacenen, utilicen 
+o consuman bienes o servicios para integrarlos en procesos de producción, transformación, 
+comercialización o prestación a terceros. No están comprendidos en esta ley los servicios de 
+profesionales liberales que requieran para su ejercicio título universitario y matrícula otorgada 
+por colegios profesionales reconocidos oficialmente o autoridad facultada para ello, pero sí la 
+publicidad que se haga de su ofrecimiento (…).
+Por Montt
+
+
+===== PAGINA 16 =====
+209
+15CAPÍTULO
+15Por su parte, el segundo párrafo del artículo 2 de la Ley de Defensa del Consumidor define a los proveedores, diciendo:Proveedores de cosas o servicios. Quedan obligados al cumplimiento de esta ley todas las personas físicas o jurídicas, de naturaleza pública o privada que, en forma profesional, aun ocasionalmente, produzcan, importen, distribuyan o comercialicen cosas o presten servicios a consumidores o usuarios. Se excluyen del ámbito de esta ley los contratos realizados entre consumidores cuyo objeto sean cosas usadas.De este cuerpo normativo surgen las obligaciones de los proveedores y las sanciones en los casos que se hubiera producido alguna violación a sus preceptos.Obligaciones de los proveedores para con los consumidoresInformación al consumidor. Quienes produzcan, importen, distribuyan o comercialicen cosas o presten servicios deben suministrar a los consumidores o usuarios, en forma cierta y objetiva, información veraz, detallada, eficaz y suficiente sobre las características esenciales de los mismos 
+(artículo 4).
+Protección al consumidor .
+a) Las cosas y servicios deben ser suministrados o prestados en forma tal que, utilizados en 
+condiciones previsibles o normales de uso, no presenten peligro alguno para la salud o inte-
+gridad física de los consumidores o usuarios (artículo 5).
+b) Cosas y servicios riesgosos. Las cosas y servicios, incluidos los servicios públicos domici-
+liarios, cuya utilización pueda suponer un riesgo para la salud o la integridad física de los 
+consumidores o usuarios, deben comercializarse observando los mecanismos, instruc-
+ciones y normas establecidas o razonables para garantizar la seguridad de los mismos. 
+En tales casos, debe entregarse un manual en idioma nacional, sobre el uso, la instalación 
+y mantenimiento de la cosa o servicio de que se trate y brindar adecuado asesoramiento. 
+Igual obligación regirá en todos los casos en que se trate de artículos importados, siendo los 
+sujetos anunciados en el artículo 4.º responsables del contenido de la traducción (artículo 6).
+Oferta. La oferta dirigida a consumidores potenciales indeterminados, obliga a quien la emite 
+durante el tiempo en que se realice, debiendo contener la fecha precisa de comienzo y de finaliza-
+ción, así como también, sus modalidades, condiciones o limitaciones.  La revocación de la oferta 
+hecha pública es eficaz una vez que haya sido difundida por medios similares a los empleados 
+para hacerla conocer (artículo 7).
+Publicidad. Las precisiones formuladas en la publicidad o en anuncios, prospectos, circulares 
+u otros medios de difusión obligan al oferente y se tienen por incluidas en el contrato con el 
+consumidor (artículo 8).
+Cosas deficientes usadas o reconstituidas. Cuando se ofrezcan en forma pública a consumi-
+dores potenciales indeterminados cosas que presenten alguna deficiencia, que sean usadas o 
+reconstituidas debe indicarse la circunstancia precisa y notoria (artículo 9).
+Herramientas para la defensa de los consumidores
+A continuación reseñaremos cuáles son las herramientas que tienen los consumidores ante las 
+situaciones más comunes que se les suelen plantear, a saber:
+Los consumidores: normas nacionales y locales que los protegen
+15
+210
+Cláusula abusiva: En este caso, el consumidor puede solicitar la nulidad de la cláusula judicial-
+mente. Muchas pueden ser las situaciones que queden contempladas en el concepto de cláusulas 
+abusivas. Pero las más importantes son aquellas que:
+1) Importan una renuncia o restricción de los derechos del consumidor;
+2) Aquellas que limitan o excluyen la responsabilidad por daños por parte de los proveedores;
+3) Aquellas que invierten la carga de la prueba en perjuicio del consumidor, haciendo recaer 
+sobre este último la prueba, invirtiendo la presunción a su favor.
+Publicidad engañosa: En este caso, el consumidor puede pedir la resolución del contrato o la 
+disminución proporcional del precio y la reparación de los daños y perjuicios si los hubiere.
+Venta fuera del establecimiento: En este supuesto, el consumidor se puede arrepentir o no 
+aceptar la compra, por lo que tiene un plazo de cinco días para devolver la cosa y obligar al 
+vendedor a que pague los gastos que irrogue la devolución.
+Reparación de los daños: Si el consumidor sufre algún perjuicio por defecto de la cosa, le puede 
+exigir al productor, fabricante, importador, distribuidor, proveedor, vendedor, o quien haya puesto 
+su marca en la cosa o servicio, que le entregue otra cosa en perfecto estado de la misma calidad 
+o bien que repare el daño provocado. En estos supuestos, la responsabilidad es solidaria.
+Procedimiento y sanciones
+El artículo 45 de la Ley fija el procedimiento administrativo 
+para el caso de presuntas infracciones a las disposiciones 
+de la Ley y sus normas reglamentarias, el que se inicia 
+de oficio o por denuncia de quien invocare un interés 
+particular o actuare en defensa del interés general de los 
+consumidores. 
+Las sanciones están previstas en el artículo 47. 
+Desarrollaremos ambos temas en el punto siguiente.
+La Ley prevé, también, el funcionamiento de organizaciones 
+que tengan como finalidad la defensa de los consumidores, las que, constituidas como personas 
+jurídicas, estarán legitimadas para accionar cuando resulten objetivamente afectados o amenazados 
+los intereses de los consumidores.
+Ley 25.156 de Defensa de la Competencia
+Otro de los medios de protección a los consumidores es la Ley 25.156 deDefensa de la Competencia,
+cuyo primer artículo establece:
+Están prohibidos y serán sancionados de conformidad con las normas de la presente ley, los actos 
+o conductas, de cualquier forma manifestados, relacionados con la producción e intercambio 
+de bienes o servicios, que tengan por objeto o efecto limitar, restringir, falsear o distorsionar la 
+competencia o el acceso al mercado o que constituyan abuso de una posición dominante en 
+un mercado, de modo que pueda resultar perjuicio para el interés económico general. Queda 
+comprendida en este artículo, en tanto se den los supuestos del párrafo anterior, la obtención 
+de ventajas competitivas significativas mediante la infracción declarada por acto administrativo 
+o sentencia firme, de otras normas.
+Por Alberto Ruggieri
+
+===== PAGINA 17 =====
+211
+15CAPÍTULO
+15La Ley sanciona:Las conductas que tengan por objeto limitar, restringir, falsear o distorsionar la competencia o el acceso al mercado;O que constituyan un abuso de la posición dominante en el mercado.El artículo 2 describe las conductas que constituyen prácticas restrictivas de la competencia:Fijar, concertar o manipular en forma directa o indirecta el precio de venta, o compra de bienes o servicios al que se ofrecen o demanden en el mercado, así como intercambiar información con el mismo objeto o efecto;Establecer obligaciones de producir, procesar, distribuir, comprar o comercializar solo una can-tidad restringida o limitada de bienes, o prestar un número, volumen o frecuencia restringido o limitado de servicios; Repartir en forma horizontal zonas, mercados, clientes y fuentes de aprovisionamiento; Concertar o coordinar posturas en las licitaciones o concursos; 
+Concertar la limitación o control del desarrollo técnico o las inversiones destinadas a la produc-
+ción o comercialización de bienes y servicios; 
+Impedir, dificultar u obstaculizar a terceras personas la entrada o permanencia en un mercado 
+o excluirlas de este;
+Fijar, imponer o practicar, directa o indirectamente, en acuerdo con competidores o individual-
+mente, de cualquier forma precios y condiciones de compra o de venta de bienes, de prestación 
+de servicios o de producción; 
+Regular mercados de bienes o servicios, mediante acuerdos para limitar o controlar la inves-
+tigación y el desarrollo tecnológico, la producción de bienes o prestación de servicios, o para 
+dificultar inversiones destinadas a la producción de bienes o servicios o su distribución; 
+Subordinar la venta de un bien a la adquisición de otro o a la utilización de un servicio, o subor-
+dinar la prestación de un servicio a la utilización de otro o a la adquisición de un bien; 
+Sujetar la compra o venta a la condición de no usar, adquirir, vender o abastecer bienes o servicios 
+producidos, procesados, distribuidos o comercializados por un tercero; 
+Imponer condiciones discriminatorias para la adquisición o enajenación de bienes o servicios 
+sin razones fundadas en los usos y costumbres comerciales; 
+Negarse injustificadamente a satisfacer pedidos concretos, para la compra o venta de bienes o 
+servicios, efectuados en las condiciones vigentes en el mercado de que se trate; 
+Suspender la provisión de un servicio monopólico dominante en el mercado a un prestatario de 
+servicios públicos o de interés público;
+Enajenar bienes o prestar servicios a precios inferiores a su costo, sin razones fundadas en los 
+usos y costumbres comerciales con la finalidad de desplazar la competencia en el mercado o de 
+producir daños en la imagen o en el patrimonio o en el valor de las marcas de sus proveedores 
+de bienes o servicios. 
+Establece el artículo 3, que:
+Quedan sometidas a las disposiciones de esta ley todas las personas físicas o jurídicas públicas 
+o privadas, con o sin fines de lucro que realicen actividades económicas en todo o en parte del 
+territorio nacional, y las que realicen actividades económicas fuera del país, en la medida en que 
+sus actos, actividades o acuerdos puedan producir efectos en el mercado nacional. A los efectos 
+Los consumidores: normas nacionales y locales que los protegen
+15
+212
+de esta ley, para determinar la verdadera naturaleza de los actos o conductas y acuerdos, atenderá 
+a las situaciones y relaciones económicas que efectivamente se realicen, persigan o establezcan. 
+La Ley establece que una persona goza de una posición dominante cuando para un determinado 
+tipo de producto o servicio: 
+a) Es la única oferente o demandante dentro del mercado nacional o en una o varias partes del 
+mundo. 
+b) Cuando sin ser la única, no está expuesta a una competencia sustancial. 
+c) Cuando por el grado de integración vertical u horizontal está en condiciones de determinar la 
+viabilidad económica de un competidor o participante en el mercado, en perjuicio de estos. 
+Por Pali Muñoz
+También define la concentración económica como 
+la forma de control de una o varias empresas, a 
+través de la realización de los siguientes actos:
+a) La fusión entre empresas;
+b) La transferencia de fondos de comercio; 
+c) La adquisición de la propiedad o cualquier 
+derecho sobre acciones o participaciones de 
+capital o títulos de deuda que den cualquier 
+tipo de derecho a ser convertidos en acciones 
+o participaciones de capital o a tener cualquier 
+tipo de influencia en las decisiones de la persona 
+que los emita cuando tal adquisición otorgue al 
+adquirente el control de, o la influencia sustan-
+cial sobre la misma; 
+d) Cualquier otro acuerdo o acto que transfiera en 
+forma fáctica o jurídica a una persona o grupo 
+económico los activos de una empresa o le 
+otorgue influencia determinante en la adop-
+ción de decisiones de administración ordinaria 
+o extraordinaria de una empresa. Todas estas 
+conductas se encuentran sancionadas ya que 
+atentan contra la libre concurrencia de los con-
+sumidores al mercado. 
+En el caso de verificarse la realización de las conductas prohibidas o penadas en esta ley, se prevé:
+El cese de los actos o conductas violatorias de la Ley;
+La aplicación de multas;
+En el caso de constatar el abuso de posición dominante o cuando se constate que se ha adqui-
+rido o consolidado una posición monopólica u oligopólica en violación de las disposiciones de 
+esta ley, el Tribunal podrá imponer el cumplimiento de condiciones que apunten a neutralizar 
+los aspectos distorsivos sobre la competencia o solicitar al juez competente que las empresas 
+infractoras sean disueltas, liquidadas, desconcertadas o divididas.
+
+===== PAGINA 18 =====
+213
+15CAPÍTULO
+15Ley 20.680 de AbastecimientoLa Ley 20.680, Ley de Abastecimiento, establece sanciones a las empresas que no suministren en forma normal la provisión de un producto o servicio, e impone sanciones a los infractores. Incluso, habilita penas de prisión para quienes vayan contra sus disposiciones. Establece el artículo 1 de la Ley de Abastecimiento:La presente ley regirá con respecto a la compraventa, permuta y locación de cosas muebles, obras y servicios, sus materias primas directas o indirectas y sus insumos lo mismo que a las prestaciones –cualquiera fuere su naturaleza, contrato o relación jurídica que las hubiere origi-nado que se destinen a la sanidad, alimentación, vestimenta, higiene, vivienda, deporte, cultura, transporte, calefacción, refrigeración, esparcimiento, así como cualquier otro bien mueble o servicio que satisfaga directamente o indirectamente– necesidades comunes o corrientes de la población. El ámbito de esta Ley comprende todos los procesos económicos relativos a dichos bienes, prestaciones y servicios y toda otra etapa de la actividad económica vinculada directa-mente o indirectamente a los mismos.
+A esos fines, el Poder Ejecutivo, por sí o a través del o de los funcionarios y/u organismos que de-
+termine, podrá adoptar entre otras las siguientes medidas:
+a) Establecer, para cualquier etapa del proceso económico, precios máximos y/o márgenes de 
+utilidad y/o disponer la congelación de los precios en los niveles vigentes o en cualquiera de los 
+niveles anteriores;
+b) Fijar precios mínimos y/o de sostén y/o de fomento;
+c) Dictar normas que rijan la comercialización, intermediación, distribución y/o producción;
+d) Obligar a continuar con la producción, industrialización, comercialización, distribución o pres-
+tación de servicios, como también a fabricar determinados productos, dentro de los niveles o 
+cuotas mínimas que estableciere la autoridad de aplicación. 
+e) Rebajar o suspender temporariamente derechos, aranceles y/o gravámenes de importación; así 
+como acordar subsidios y/o exenciones impositivas, cuando ello sea necesario para asegurar el 
+abastecimiento, y/o la prestación de servicios;
+f) Prohibir o restringir la exportación cuando lo requieran las necesidades del país;
+g) En caso de necesidad imperiosa de asegurar el abastecimiento y/o prestación de servicios, 
+intervenir temporariamente, para su uso, explotaciones agropecuarias, forestales, mineras, 
+pesqueras; establecimientos industriales, comerciales y empresas de transporte; y disponer 
+temporariamente, para su uso, elementos indispensables para el cumplimiento del proceso de 
+producción, comercialización o distribución y medios de transporte, consignando con posterio-
+ridad su valor de uso y/o sus costos operativos.
+Sin perjuicio de la adopción de las medidas mencionadas, la Ley establece diversas sanciones para 
+quienes incurran en los actos que la Ley prohíbe:
+a) Multa;
+b) Arresto de hasta noventa días;
+c) Clausura del establecimiento por un plazo de hasta noventa días;
+d) Inhabilitación de hasta dos años a los infractores para el uso o renovación de créditos;
+e) Comiso de las mercaderías y productos objeto de la infracción;
+Los consumidores: normas nacionales y locales que los protegen
+15
+214
+f) Inhabilitación especial de uno a cinco años para ejercer el comercio y la función pública;
+g) Suspensión de hasta cinco años en los registros de proveedores del Estado, pudiendo igualmente 
+disponerse por el mismo la rescisión de los contratos hayan o no tenido principio de ejecución;
+h) Publicación de la sentencia condenatoria, a costa del infractor;
+i) Suspensión del uso de patentes y marcas por un lapso de hasta tres años.
+3   LOS SERVICIOS PÚBLICOS. RECURSOS ADMINISTRATIVOS Y 
+JUDICIALES
+Los servicios públicos: concepto y funciones
+Entendemos por servicio público al conjunto de 
+actividades y prestaciones brindadas por el Esta-
+do, que tiene como finalidad satisfacer en forma 
+regular necesidades de los ciudadanos. Se trata de 
+los servicios de energía eléctrica, gas natural, agua, 
+telefonía, etcétera. Estas actividades el Estado puede 
+desarrollarlas en forma directa o a través de terceros 
+(empresas concesionarias). 
+Los entes reguladores son organismos que contro-
+lan la gestión y prestación de servicios por parte de 
+las concesionarias y la relación de estas concesiona-
+rias con los consumidores. Podemos mencionar los 
+siguientes: ENARGAS (Ente Nacional Regulador del 
+Gas); ENRE (Ente Nacional de Regulación de la Elec-
+tricidad); CNRT (Comisión Nacional de Regulación 
+del Transporte), entre otros.
+Susfunciones principales son: 
+Intermediar como árbitros entre las empresas prestadoras y sus clientes. Se debe recurrir a ellos 
+una vez agotadas las posibilidades de ser escuchados por las respectivas empresas de servicios.
+Supervisar el respeto de los cuadros tarifarios vigentes.
+Ejercer el contralor de las normas de calidad de las prestaciones.
+Ante un incumplimiento por parte de las empresas proveedoras del servicio es el Ente Regulador 
+ante quien debe dirigirse el usuario.  Para ello, se ha establecido una legislación específica que de-
+termina las pautas de funcionamiento de las concesiones de servicios públicos fijando los derechos 
+y obligaciones del prestador, del Estado y los usuarios y consumidores, como los procedimientos 
+administrativos por medio de los cuales se resuelven los conflictos que se originen. 
+De esta forma, ante los mismos entes se sustancian las correspondientes instancias administrativas 
+para tramitar reclamos y denuncias de los usuarios y consumidores, siendo de aplicación supletoria 
+la Ley de Defensa del Consumidor (Ley 24.240).  Esta prevé la situación de las empresas prestadoras 
+de servicios públicos a domicilio, estableciendo en su artículo 25, que: las empresas prestadoras de 
+servicios públicos a domicilio deben entregar al usuario constancia escrita de las condiciones de la 
+prestación y de los derechos y obligaciones de ambas partes contratantes. Sin perjuicio de ello, deben 
+mantener tal información a disposición de los usuarios en todas las oficinas de atención al público. 
+Por Sendra
+
+
+===== PAGINA 19 =====
+215
+15CAPÍTULO
+15Los servicios públicos domiciliarios con legislación específica y cuya actuación sea controlada por los organismos que ella contempla serán regidos por esas normas, aplicándose la Ley de Defensa del Consumidor supletoriamente.  El carácter de norma supletoria no implica la inaplicabilidad de la Ley de Defensa de Consumidor sino que se establece un orden de prelación por el cual primero, en caso de existir un reclamo o un conflicto, se deben aplicar las normas en materia de derechos de consumidores y usuarios contenidas en los marcos legales específicos que regulan la prestación del servicio público de que se trate. En el caso de que dichas regulaciones carezcan de normas específicas, resulta de aplicación la Ley de Defensa del Consumidor. Según la Ley de Defensa del Consumidor, una de las características de la relación usuario y prestador del servicio público es la reciprocidad en el trato. En este sentido, las empresas deben otorgar a los usuarios reciprocidad de trato, aplicando para los reintegros o devoluciones los mismos criterios que establezcan para los cargos por mora. Existe un registro de reclamos. Las empresas prestadoras deben habilitar un registro de reclamos, en donde quedarán asentadas las presentaciones de los usuarios. Dichos reclamos deben ser sa-
+tisfechos en plazos perentorios conforme a la reglamentación de la presente ley. 
+Asimismo, existe la obligación de garantizar la seguridad de las instalaciones, y de brindar infor-
+mación. Los usuarios de servicios públicos que se prestan a domicilio y requieren instalaciones 
+específicas deben ser convenientemente informados sobre las condiciones de seguridad de las 
+instalaciones y de los artefactos. 
+Respecto de los instrumentos y unidades de medición, la autoridad competente queda facultada para 
+intervenir en la verificación del buen funcionamiento de los instrumentos de medición de energía, 
+combustibles, comunicaciones, agua potable o cualquier otro similar, cuando existan dudas sobre 
+las lecturas efectuadas por las empresas prestadoras de los respectivos servicios. 
+Tanto los instrumentos como las unidades de medición deberán ser los reconocidos y legalmente 
+autorizados. Las empresas prestatarias garantizarán a los usuarios el control individual de los 
+consumos. 
+Respecto de la facturación de los servicios, las facturas deberán ser entregadas al usuario con no 
+menos de diez días de anticipación a la fecha de su vencimiento. 
+Cuando la prestación del servicio público domiciliario sufra alteraciones, se presume que es por causa 
+imputable a la empresa prestadora. Efectuado el reclamo por el usuario, la empresa dispone de un 
+plazo máximo de treinta días para demostrar que la interrupción o alteración no le es imputable.
+Defensa del consumidor
+Los consumidores: normas nacionales y locales que los protegen
+15
+216
+En caso contrario, la empresa deberá reintegrar el importe total del servicio no prestado dentro del 
+plazo establecido precedentemente. Esta disposición no es aplicable cuando el valor del servicio 
+no prestado es deducido de la factura correspondiente. 
+El usuario puede interponer el reclamo desde la interrupción o alteración del servicio hasta los 
+quince días posteriores al vencimiento de la factura.
+Recursos de la Ley del Consumidor: administrativos y judiciales 
+Procedimiento administrativo
+La Ley de Defensa del Consumidor (LDC) establece que la autoridad nacional de aplicación iniciará 
+actuaciones administrativas en caso de presuntas infracciones a las disposiciones de la Ley o sus 
+normas reglamentarias, de oficio o por denuncia de quien invocare un interés particular o actuare 
+en defensa del interés general de los consumidores. Previa instancia conciliatoria, se procederá a 
+labrar acta en la que se dejará constancia del hecho denunciado o verificado y de la disposición 
+presuntamente infringida. En la misma acta se dispondrá agregar la documentación acompañada 
+y citar al presunto infractor para que, dentro del plazo de cinco días hábiles, presente por escrito 
+su descargo y ofrezca las pruebas que hacen a su derecho. 
+La constancia del acta labrada, como las comprobaciones técnicas que se dispusieren, constituirán 
+prueba suficiente de los hechos así comprobados, salvo en los casos en que resulten desvirtuados 
+por otras pruebas. Las pruebas se admitirán, solamente, en casos de existir hechos controvertidos 
+y siempre que no resulten manifiestamente inconducentes. 
+La prueba deberá producirse entre el término de diez días hábiles, prorrogables cuando haya 
+causas justificadas, teniéndose por desistidas aquellas no producidas dentro de dicho plazo por 
+causa imputable al infractor. 
+En el acta, así como en cualquier momento durante la tramitación del sumario, la autoridad de 
+aplicación podrá ordenar como medida preventiva el cese de la conducta que se reputa en violación 
+de esta ley y sus reglamentaciones. 
+Concluidas las diligencias sumariales, se dictará la resolución definitiva dentro del término de 
+veinte días hábiles. 
+Contra los actos administrativos que dispongan sanciones se podrá recurrir por ante la Cámara Na-
+cional de Apelaciones en lo Contencioso Administrativo Federal, o ante las cámaras federales de ape-
+laciones con asiento en las provincias, según corresponda de acuerdo al lugar de comisión del hecho. 
+El recurso deberá interponerse ante la misma autoridad que dictó la resolución, dentro de los diez 
+días hábiles de notificada y será concedido en relación y con efecto suspensivo, excepto cuando se 
+hubiera denegado medidas de prueba, en que será concedido libremente.
+Sanciones
+La LDC, en su artículo 47, prevé una serie de sanciones en caso de que se verifique la existencia 
+de la infracción, las que se podrán aplicar independiente o conjuntamente, según resulte de las 
+circunstancias del caso:
+a) Apercibimiento;
+b) Multa de quinientos pesos ($500) a quinientos mil pesos ($500.000), hasta alcanzar el triple de 
+la ganancia o beneficio ilegal obtenido por la infracción; 
+
+===== PAGINA 20 =====
+217
+15CAPÍTULO
+15c) Decomiso de las mercaderías y productos objeto de la infracción; d) Clausura del establecimiento o suspensión del servicio afectado por un plazo de hasta treinta días;e) Suspensión de hasta cinco años en los registros de proveedores que posibilitan contratar con el Estado; f) La pérdida de concesiones, privilegios, regímenes impositivos o crediticios especiales de que gozare.En todos los casos, se dispondrá la publicación de la resolución condenatoria, a costa del infractor, en el diario de mayor circulación de la jurisdicción donde se cometió la infracción. Quienes presentaren denuncias maliciosas o sin justa causa ante la autoridad de aplicación serán sancionados sin perjuicio de las sanciones que pudieren corresponder por aplicación de las normas civiles y penales. Se considerará reincidente a quien, habiendo sido sancionado por una infracción a esta ley, incurra en otra de similar naturaleza dentro del término de tres años. 
+Comisión de un delito 
+Si del sumario surgiese la eventual comisión de un delito, se remitirán las actuaciones al juez com-
+petente (artículo 51 LDC).
+Acciones judiciales 
+Sin perjuicio de lo dispuesto en esta ley, el consumidor y usuario podrán iniciar acciones judiciales 
+cuando sus intereses resulten afectados o amenazados (artículo 52 LDC). La acción corresponderá 
+al consumidor o usuario, a las asociaciones de consumidores constituidas como personas jurídicas, 
+a la autoridad de aplicación nacional o local y al ministerio público. El ministerio público, cuando 
+no intervenga en el proceso como parte, actuará obligatoriamente como fiscal de la Ley. Las aso-
+ciaciones de consumidores estarán habilitadas como litisconsortes de cualquiera de las partes. 
+En el proceso judicial se aplicarán las normas del proceso de conocimiento más abreviado que rijan 
+en la jurisdicción del tribunal ordinario competente. 
+Quienes ejerzan las acciones previstas en esta ley representando un derecho o interés individual po-
+drán acreditar mandato mediante simple acta poder en los términos que establezca la reglamentación. 
+Las actuaciones judiciales que se inicien de conformidad con la presente ley gozarán del beneficio 
+de justicia gratuita.
+Efectos de la sentencia 
+La sentencia dictada en un proceso no promovido por el consumidor o usuario solo tendrá autoridad 
+de cosa juzgada para el demandado, cuando la acción promovida en los términos establecidos en 
+el segundo párrafo del artículo 52 (por las asociaciones de consumidores constituidas como per-
+sonas jurídicas, la autoridad de aplicación nacional o local o el ministerio público) sea admitida 
+y la cuestión afecte un interés general.  Cuando la sentencia acogiere la pretensión, la apelación 
+será concedida al solo efecto devolutivo. El artículo 55 (LDC) establece que las asociaciones de 
+consumidores constituidas como personas jurídicas están legitimadas para accionar cuando re-
+sulten objetivamente afectados o amenazados los intereses de los consumidores, sin perjuicio de 
+la intervención del usuario o consumidor.
+Los consumidores: normas nacionales y locales que los protegen
+15
+218
+4   LA PUBLICIDAD ENGAÑOSA
+En el mundo actual, la publicidad adquiere una importancia vital al momento de ofertar 
+bienes y servicios ya que moviliza a los consumidores a su adquisición respecto de otros. 
+Entendemos por publicidad a toda forma de comunicación realizada por una persona física o jurídi-
+ca, pública o privada, en el ejercicio de una actividad comercial, industrial, artesanal o profesional, 
+con el fin de promover de forma directa o indirecta la contratación de bienes muebles o inmuebles, 
+servicios, derechos y obligaciones.25
+Legislación sobre publicidad engañosa: 
+Del mismo modo que la publicidad le permite a los consumidores conocer las calidades o caracte-
+rísticas de los productos o servicios que se ofertan, la legislación castiga la publicidad engañosa. 
+Decimos que es engañosa la publicidad que de cualquier manera, incluida su presentación, induce 
+o puede inducir a error a sus destinatarios, pudiendo afectar a su comportamiento económico, o 
+perjudicar o ser capaz de perjudicar a un competidor. Es asimismo engañosa la publicidad que 
+silencie datos fundamentales de los bienes, actividades o servicios cuando dicha omisión induzca 
+a error de los destinatarios.26
+Nuestra legislación sanciona la publicidad engañosa en la Ley 22.802 de Lealtad Comercial. Dice
+en su artículo 9:
+Queda prohibida la realización de cualquier clase de presentación, de publicidad o propaganda 
+que mediante inexactitudes u ocultamientos pueda inducir a error, engaño o confusión respecto 
+de las características o propiedades, naturaleza, origen, calidad, pureza, mezcla, cantidad, uso, 
+precio, condiciones de comercialización o técnicas de producción de bienes muebles, inmuebles 
+o servicios.
+Establece como sanción:
+En los casos de violación de la prohibición contenida en el artículo 9º de la presente ley, las 
+autoridades de aplicación podrán ordenar, si la gravedad del caso lo hiciera conveniente, la 
+publicación completa o resumida del pronunciamiento sancionatorio, por cuenta del infractor 
+utilizándose el mismo medio por el que se hubiera cometido la infracción, o el que disponga la 
+autoridad de aplicación.
+Por su parte, la Ley de Defensa del Consumidor establece los efectos de la publicidad, diciendo 
+en su artículo 8: 
+Efectos de la publicidad. Las precisiones formuladas en la publicidad o en anuncios, prospectos, 
+circulares u otros medios de difusión obligan al oferente y se tienen por incluidas en el contrato 
+con el consumidor. 
+25 Concepto brindado por la Secretaría de Defensa de la Competencia y del Consumidor.
+26 Ídem anterior.
