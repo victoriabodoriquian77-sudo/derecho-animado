@@ -1,0 +1,763 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Módulo Derecho · Video animado</title>
+<style>
+:root{--bg:#060B14;--panel:#111C2E;--teal:#1BA89B;--amber:#F2A03D;--tx:#E8EEF7}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+
+/* ---------- feed con scroll ---------- */
+#feed{height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory;
+  scroll-behavior:smooth;overscroll-behavior:contain}
+.slide{height:100vh;scroll-snap-align:center;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;position:relative;padding:20px 20px 26px}
+
+.meta{position:absolute;top:max(18px,env(safe-area-inset-top));left:20px;right:20px;
+  display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#8FA3BF;font-weight:800}
+.idx span{color:#4C5F7A;font-weight:600}
+
+.stage{display:flex;flex-direction:column;align-items:center;gap:14px}
+.vid{height:auto;max-height:min(74vh,calc(100vh - 250px));max-width:100%;
+  border-radius:16px;background:#000;box-shadow:0 24px 70px rgba(0,0,0,.75);
+  opacity:.45;transition:opacity .3s}
+.slide.activo .vid{opacity:1}
+.titulo{font-size:19px;font-weight:800;letter-spacing:-.2px;text-align:center;
+  max-width:min(92vw,460px);line-height:1.25}
+
+.acciones{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;justify-content:center}
+.btn{background:#16233A;color:#DCE6F4;border:1px solid #2A3B55;border-radius:999px;
+  padding:10px 18px;font-size:13px;font-weight:700;cursor:pointer;transition:.15s;
+  font-family:inherit}
+.btn:hover{background:var(--teal);border-color:var(--teal);color:#04120F}
+.btn.on{background:var(--amber);border-color:var(--amber);color:#0B1220}
+
+/* barra de progreso del feed */
+#barra{position:fixed;left:0;right:0;bottom:0;height:3px;background:#16233A;z-index:30}
+#barra i{display:block;height:100%;width:0;background:var(--amber);transition:width .15s}
+#pista{position:fixed;right:10px;top:50%;transform:translateY(-50%);z-index:20;
+  display:flex;flex-direction:column;gap:5px;max-height:70vh;overflow:hidden}
+#pista b{width:3px;height:100%;border-radius:2px;background:#22304A;display:block;
+  width:3px;min-height:5px;transition:.2s}
+#pista b.on{background:var(--amber)}
+
+/* ---------- pantalla completa ---------- */
+#grande{position:fixed;inset:0;z-index:60;background:#000;display:none;
+  flex-direction:column;align-items:center;justify-content:center;padding:20px}
+#grande.on{display:flex}
+#grande video{width:auto;height:auto;max-width:100%;max-height:82vh;border-radius:12px}
+#grandeTit{margin-top:14px;color:var(--amber);font-weight:800;font-size:16px;text-align:center}
+#cerrar{position:absolute;top:max(16px,env(safe-area-inset-top));right:18px;
+  background:#1B2A42;color:#E8EEF7;border:1px solid #33445F;border-radius:999px;
+  padding:11px 20px;font-size:14px;font-weight:700;cursor:pointer;z-index:2}
+#cerrar:hover{background:var(--amber);border-color:var(--amber);color:#0B1220}
+
+#ayuda{position:fixed;left:50%;transform:translateX(-50%);bottom:22px;z-index:25;
+  background:#101B2D;border:1px solid #22304A;border-radius:999px;padding:9px 18px;
+  font-size:12.5px;color:#8FA3BF;transition:opacity .5s;pointer-events:none}
+@media (max-width:640px){
+  .titulo{font-size:16px}
+  .btn{padding:9px 14px;font-size:12px}
+  #ayuda{font-size:11px}
+}
+</style></head><body>
+
+<div id="feed">
+
+  <section class="slide" data-i="0" data-src="12-Contratos/01-Qué es un contrato.mp4" data-t="Qué es un contrato">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">01 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Qué es un contrato</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="1" data-src="12-Contratos/02-Libertad de contratar.mp4" data-t="Libertad de contratar">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">02 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Libertad de contratar</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="2" data-src="12-Contratos/03-Cómo se clasifican.mp4" data-t="Cómo se clasifican">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">03 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Cómo se clasifican</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="3" data-src="12-Contratos/04-Cómo se forma el consentimiento.mp4" data-t="Cómo se forma el consentimiento">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">04 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Cómo se forma el consentimiento</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="4" data-src="12-Contratos/05-Contratos por adhesión.mp4" data-t="Contratos por adhesión">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">05 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Contratos por adhesión</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="5" data-src="12-Contratos/06-El objeto del contrato.mp4" data-t="El objeto del contrato">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">06 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El objeto del contrato</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="6" data-src="12-Contratos/07-La causa del contrato.mp4" data-t="La causa del contrato">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">07 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La causa del contrato</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="7" data-src="12-Contratos/08-La forma del contrato.mp4" data-t="La forma del contrato">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">08 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La forma del contrato</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="8" data-src="12-Contratos/09-Cómo se prueba.mp4" data-t="Cómo se prueba">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">09 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Cómo se prueba</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="9" data-src="12-Contratos/10-Los efectos del contrato.mp4" data-t="Los efectos del contrato">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">10 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Los efectos del contrato</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="10" data-src="12-Contratos/11-Contrato de obra y servicios.mp4" data-t="Contrato de obra y servicios">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">11 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Contrato de obra y servicios</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="11" data-src="12-Contratos/12-Qué puede ser un servicio.mp4" data-t="Qué puede ser un servicio">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">12 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Qué puede ser un servicio</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="12" data-src="12-Contratos/13-La compraventa.mp4" data-t="La compraventa">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">13 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La compraventa</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="13" data-src="12-Contratos/14-La locación.mp4" data-t="La locación">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">14 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La locación</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="14" data-src="12-Contratos/15-El plazo mínimo de la locación.mp4" data-t="El plazo mínimo de la locación">
+    <div class="meta">
+      <div class="cap">Contratos</div>
+      <div class="idx">15 <span>/ 15</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El plazo mínimo de la locación</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="15" data-src="14-Titulos-Valores/01-Qué es un título valor.mp4" data-t="Qué es un título valor">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">01 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Qué es un título valor</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="16" data-src="14-Titulos-Valores/02-Los tres caracteres.mp4" data-t="Los tres caracteres">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">02 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Los tres caracteres</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="17" data-src="14-Titulos-Valores/03-Clases de títulos.mp4" data-t="Clases de títulos">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">03 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Clases de títulos</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="18" data-src="14-Titulos-Valores/04-El cheque común.mp4" data-t="El cheque común">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">04 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El cheque común</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="19" data-src="14-Titulos-Valores/05-Los requisitos del cheque.mp4" data-t="Los requisitos del cheque">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">05 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Los requisitos del cheque</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="20" data-src="14-Titulos-Valores/06-Letras contra números.mp4" data-t="Letras contra números">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">06 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Letras contra números</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="21" data-src="14-Titulos-Valores/07-Cuándo se rechaza.mp4" data-t="Cuándo se rechaza">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">07 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Cuándo se rechaza</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="22" data-src="14-Titulos-Valores/08-El plazo para cobrarlo.mp4" data-t="El plazo para cobrarlo">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">08 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El plazo para cobrarlo</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="23" data-src="14-Titulos-Valores/09-El cheque cruzado.mp4" data-t="El cheque cruzado">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">09 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El cheque cruzado</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="24" data-src="14-Titulos-Valores/10-El cheque de pago diferido.mp4" data-t="El cheque de pago diferido">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">10 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El cheque de pago diferido</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="25" data-src="14-Titulos-Valores/11-La letra de cambio.mp4" data-t="La letra de cambio">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">11 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La letra de cambio</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="26" data-src="14-Titulos-Valores/12-El pagaré.mp4" data-t="El pagaré">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">12 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El pagaré</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="27" data-src="14-Titulos-Valores/13-Los sujetos del cheque.mp4" data-t="Los sujetos del cheque">
+    <div class="meta">
+      <div class="cap">Títulos valores</div>
+      <div class="idx">13 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Los sujetos del cheque</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="28" data-src="15-Consumidor/01-La asimetría del consumo.mp4" data-t="La asimetría del consumo">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">01 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La asimetría del consumo</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="29" data-src="15-Consumidor/02-El artículo 42.mp4" data-t="El artículo 42">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">02 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El artículo 42</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="30" data-src="15-Consumidor/03-Las tres leyes.mp4" data-t="Las tres leyes">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">03 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Las tres leyes</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="31" data-src="15-Consumidor/04-Consumidor y proveedor.mp4" data-t="Consumidor y proveedor">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">04 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Consumidor y proveedor</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="32" data-src="15-Consumidor/05-Quién es el proveedor.mp4" data-t="Quién es el proveedor">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">05 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Quién es el proveedor</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="33" data-src="15-Consumidor/06-Las obligaciones del proveedor.mp4" data-t="Las obligaciones del proveedor">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">06 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Las obligaciones del proveedor</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="34" data-src="15-Consumidor/07-La publicidad engañosa.mp4" data-t="La publicidad engañosa">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">07 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">La publicidad engañosa</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="35" data-src="15-Consumidor/08-Las cláusulas abusivas.mp4" data-t="Las cláusulas abusivas">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">08 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Las cláusulas abusivas</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="36" data-src="15-Consumidor/09-Las herramientas del consumidor.mp4" data-t="Las herramientas del consumidor">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">09 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Las herramientas del consumidor</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="37" data-src="15-Consumidor/10-Compras fuera del local.mp4" data-t="Compras fuera del local">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">10 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Compras fuera del local</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="38" data-src="15-Consumidor/11-El procedimiento y las sanciones.mp4" data-t="El procedimiento y las sanciones">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">11 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">El procedimiento y las sanciones</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="39" data-src="15-Consumidor/12-Los servicios públicos.mp4" data-t="Los servicios públicos">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">12 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Los servicios públicos</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+  <section class="slide" data-i="40" data-src="15-Consumidor/13-Defensa de la Competencia.mp4" data-t="Defensa de la Competencia">
+    <div class="meta">
+      <div class="cap">Defensa del consumidor</div>
+      <div class="idx">13 <span>/ 13</span></div>
+    </div>
+    <div class="stage">
+      <video class="vid" muted loop playsinline preload="none"></video>
+      <div class="titulo">Defensa de la Competencia</div>
+    </div>
+    <div class="acciones">
+      <button class="btn ver" title="Ver en grande">⤢ Ver en grande</button>
+      <button class="btn sonido" title="Activar sonido">🔇 Activar sonido</button>
+    </div>
+  </section>
+</div>
+
+<div id="pista"></div>
+<div id="barra"><i></i></div>
+<div id="ayuda">Scrolleá para pasar de tema · espacio para sonido</div>
+
+<div id="grande" role="dialog" aria-modal="true">
+  <button id="cerrar" title="Cerrar (Esc)">✕ Salir</button>
+  <video id="gvid" controls playsinline></video>
+  <div id="grandeTit"></div>
+</div>
+
+<script>
+const feed = document.getElementById('feed');
+const slides = [...document.querySelectorAll('.slide')];
+const barra = document.querySelector('#barra i');
+const pista = document.getElementById('pista');
+const ayuda = document.getElementById('ayuda');
+const grande = document.getElementById('grande');
+const gvid = document.getElementById('gvid');
+const grandeTit = document.getElementById('grandeTit');
+let sonidoGlobal = false;
+
+/* puntitos de la pista lateral */
+slides.forEach(() => pista.appendChild(document.createElement('b')));
+const puntos = [...pista.children];
+
+/* carga diferida: solo el slide actual y sus vecinos tienen src */
+function gestionar() {
+  const h = feed.clientHeight;
+  const pos = feed.scrollTop;
+  let activo = 0;
+  slides.forEach((s, i) => {
+    const d = Math.abs(i * h - pos);
+    if (d < h / 2) activo = i;
+  });
+
+  slides.forEach((s, i) => {
+    const v = s.querySelector('.vid');
+    const cerca = Math.abs(i - activo) <= 1;
+    if (cerca && !v.src) {
+      v.src = encodeURI(s.dataset.src);
+      v.muted = !sonidoGlobal;
+    }
+    if (!cerca && v.src) {
+      v.pause();
+      v.removeAttribute('src');
+      v.load();
+    }
+    s.classList.toggle('activo', i === activo);
+  });
+
+  const v = slides[activo].querySelector('.vid');
+  if (v.src) v.play().catch(() => {});
+
+  puntos.forEach((p, i) => p.classList.toggle('on', i === activo));
+  barra.style.width = ((activo + 1) / slides.length * 100) + '%';
+  ayuda.style.opacity = activo === 0 ? 1 : 0;
+  return activo;
+}
+
+feed.addEventListener('scroll', gestionar, { passive: true });
+window.addEventListener('resize', gestionar);
+gestionar();
+
+/* teclado: flechas, espacio para sonido */
+document.addEventListener('keydown', e => {
+  if (grande.classList.contains('on')) {
+    if (e.key === 'Escape') cerrarGrande();
+    return;
+  }
+  const h = feed.clientHeight;
+  const i = Math.round(feed.scrollTop / h);
+  if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+    e.preventDefault(); feed.scrollTo({ top: (i + 1) * h, behavior: 'smooth' });
+  }
+  if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+    e.preventDefault(); feed.scrollTo({ top: (i - 1) * h, behavior: 'smooth' });
+  }
+  if (e.key === ' ') {
+    e.preventDefault(); alternarSonido();
+  }
+});
+
+/* boton de sonido: desmutea el video activo y recuerda la eleccion */
+function alternarSonido() {
+  sonidoGlobal = !sonidoGlobal;
+  slides.forEach(s => {
+    const v = s.querySelector('.vid');
+    v.muted = !sonidoGlobal;
+    const b = s.querySelector('.sonido');
+    b.textContent = sonidoGlobal ? '🔊 Sonido activo' : '🔇 Activar sonido';
+    b.classList.toggle('on', sonidoGlobal);
+  });
+  const a = slides.find(s => s.classList.contains('activo'));
+  if (a) a.querySelector('.vid').play().catch(() => {});
+}
+slides.forEach(s => s.querySelector('.sonido').onclick = alternarSonido);
+
+/* ver en grande */
+slides.forEach(s => {
+  s.querySelector('.ver').onclick = () => {
+    const v = s.querySelector('.vid');
+    gvid.src = v.src;
+    gvid.muted = !sonidoGlobal;
+    grandeTit.textContent = s.dataset.t;
+    grande.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    gvid.play().catch(() => {});
+  };
+});
+
+function cerrarGrande() {
+  grande.classList.remove('on');
+  gvid.pause();
+  gvid.removeAttribute('src');
+  gvid.load();
+  gestionar();
+}
+document.getElementById('cerrar').onclick = cerrarGrande;
+grande.addEventListener('click', e => { if (e.target === grande) cerrarGrande(); });
+</script></body></html>
