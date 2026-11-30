@@ -7,7 +7,7 @@
 
 ## Qué hay acá
 
-- **`out/entrega/modulo-completo/`** — los 41 videos renderizados + un `index.html` con reproductor
+- **`docs/modulo/`** — los 41 videos renderizados + un `index.html` con reproductor
 - **`src/edu/`** — el sistema visual: 9 *gadgets* reutilizables y 4 poses del profesor
 - **`work/guiones.json`** — la narración de los 41 temas, escena por escena
 - **`work/gen-guiones.py`** — el generador de esos guiones

@@ -1,9 +1,6 @@
 node_modules/
 .venv/
-out/*
-# la entrega sí se publica (es el resultado del proyecto)
-!out/entrega/
-out/entrega/video/
+out/
 .DS_Store
 *.mp3
 *.wav
